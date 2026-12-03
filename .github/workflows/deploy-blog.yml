@@ -160,13 +160,23 @@ jobs:
                           buttons=re.findall(r'<a class="component-button" href="([^"]+)"[^>]*>(.*?)</a>',sections[0],re.S|re.I)
                           if len(buttons)!=1: raise ValueError("CTA publico sem botao real: "+slug)
                           source=article.get("conteudoHTML") or ""
-                          link=re.search(r'LINK:\s*(https://[^\s<]+)',source,re.I)
-                          label=re.search(r'BOTÃO:\s*(.*?)</p>',source,re.I|re.S)
-                          if not (link and label): raise ValueError("CTA fonte incompleto: "+slug)
                           href=html.unescape(buttons[0][0]).strip()
                           shown=html.unescape(re.sub(r'<[^>]+>',"",buttons[0][1])).strip()
-                          expected_href=html.unescape(link.group(1)).strip()
-                          expected_label=html.unescape(re.sub(r'<[^>]+>',"",label.group(1))).strip()
+                          # Os JSON historicos possuem dois formatos aprovados de CTA:
+                          # BOTÃO/LINK editoriais ou ancora HTML pronta (geb-cta-button).
+                          source_cta=re.search(r'<section\b[^>]*data-geb-component="cta"[^>]*>(.*?)</section>',source,re.I|re.S)
+                          original=source_cta.group(1) if source_cta else source
+                          link=re.search(r'LINK:\s*(https://[^\s<]+)',original,re.I)
+                          label=re.search(r'BOTÃO:\s*(.*?)</p>',original,re.I|re.S)
+                          if link and label:
+                              expected_href=html.unescape(link.group(1)).strip()
+                              expected_label=html.unescape(re.sub(r'<[^>]+>',"",label.group(1))).strip()
+                          else:
+                              anchors=re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',original,re.I|re.S)
+                              if len(anchors)!=1:
+                                  raise ValueError("CTA fonte sem botao unico rastreavel: "+slug)
+                              expected_href=html.unescape(anchors[0][0]).strip()
+                              expected_label=html.unescape(re.sub(r'<[^>]+>',"",anchors[0][1])).strip()
                           if href != expected_href or shown != expected_label:
                               raise ValueError("CTA publico diferente do JSON aprovado: "+slug)
                           if public_html.count('<section id="referencias"')!=1:
