@@ -1,0 +1,30 @@
+{
+  "titulo": "Se o aviso da aula é um som, o que aparece na legenda?",
+  "subtitulo": "Revise uma atividade gravada para descobrir se o estudante consegue identificar o início, o fim e a troca de etapas sem depender do áudio.",
+  "slug": "aula-gravada-legenda-sons-instrucao",
+  "resumo": "Revise uma atividade gravada para descobrir se o estudante consegue identificar o início, o fim e a troca de etapas sem depender do áudio.",
+  "categoria": "Inclusão",
+  "categorias": [
+    "Inclusão"
+  ],
+  "tags": [
+    "legendas",
+    "educação inclusiva",
+    "vídeo acessível"
+  ],
+  "generoEditorial": "Explicativo/guia",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "08/12/2026",
+  "dataEditorialISO": "2026-12-08",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "Se o aviso da aula é um som, o que aparece na legenda?",
+  "descricaoSEO": "Revise uma atividade gravada para descobrir se o estudante consegue identificar o início, o fim e a troca de etapas sem depender do áudio.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/aula-gravada-legenda-sons-instrucao/",
+  "conteudoHTML": "<p>“Quando ouvir o segundo toque, troque de exercício.” A legenda reproduz a fala do professor com precisão. Um minuto depois, o toque soa e nada muda na tela. Quem acompanha a atividade sem áudio recebe a regra e perde o momento de aplicá-la.</p><p>O checklist de comunicação audiovisual acessível da Enap orienta identificar sons relevantes já no roteiro. Uma pergunta ajuda a decidir o que precisa aparecer. Se o som desaparecer, o estudante ainda sabe o que fazer?</p><h2>Revise a aula pela tarefa</h2><p>Assista ao trecho sem áudio e tente executar as instruções. Marque o instante em que falta alguma informação. No exemplo, o primeiro toque pode acompanhar um aviso visual de início. O segundo pode trazer a indicação de que chegou a hora de mudar de exercício.</p><p>Se dois participantes conversam fora do enquadramento, confira também se o estudante identifica de quem é cada intervenção. Um comentário do instrutor e uma dúvida do aluno podem assumir sentidos muito diferentes quando aparecem sem identificação.</p><h2>Confira a versão que vai ao ar</h2><p>Abra o vídeo na plataforma usada pela turma e ative as legendas. Verifique se o aviso entra no momento certo, permanece tempo suficiente para a leitura e deixa visível a demonstração. Quando houver janela de Libras, confira o espaço ocupado pelos dois recursos.</p><p>O ensaio sem áudio aponta falhas possíveis. Convide usuários dos recursos a avaliar a atividade e pergunte em que momento tiveram dúvida sobre a próxima ação. Essa resposta ajuda a decidir o que precisa mudar na edição.</p><section data-geb-component=\"cta\"><h3>Revise a comunicação das suas aulas</h3><p>Conheça as frentes de formação em Libras e acessibilidade comunicacional do GEB Inclusão para planejar materiais com sua equipe.</p><a class=\"component-button\" href=\"https://gebinclusao.grupoeduardabispo.com.br/\">Conhecer soluções de inclusão</a></section>",
+  "referenciasPublicas": [
+    "ESCOLA NACIONAL DE ADMINISTRAÇÃO PÚBLICA. Rotas para acessibilidade. Checklist de comunicação audiovisual e multimídia acessível, [s.d.]. Acesso em: 11 dez. 2026. https://www2.enap.gov.br/docs/456/Checklist_Rota_3__Comunicacao_Audiovisual_e_Multimidia_Acessivel_-_para_portal.pdf#page=1"
+  ]
+}

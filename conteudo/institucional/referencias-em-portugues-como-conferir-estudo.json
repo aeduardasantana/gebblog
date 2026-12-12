@@ -1,0 +1,32 @@
+{
+  "titulo": "Como conferir uma pesquisa em português ao ler o Blog GEB",
+  "subtitulo": "Saiba reconhecer uma tradução publicada, uma adaptação brasileira e uma reportagem sobre o estudo original.",
+  "slug": "referencias-em-portugues-como-conferir-estudo",
+  "resumo": "Saiba reconhecer uma tradução publicada, uma adaptação brasileira e uma reportagem sobre o estudo original.",
+  "categoria": "Institucional",
+  "categorias": [
+    "Institucional"
+  ],
+  "tags": [
+    "referências em português",
+    "validação",
+    "pesquisa"
+  ],
+  "generoEditorial": "Institucional",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "11/12/2026",
+  "dataEditorialISO": "2026-12-11",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "Como conferir uma pesquisa em português ao ler o Blog GEB",
+  "descricaoSEO": "Saiba reconhecer uma tradução publicada, uma adaptação brasileira e uma reportagem sobre o estudo original.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/referencias-em-portugues-como-conferir-estudo/",
+  "conteudoHTML": "<p>Uma reportagem em português conta que pesquisadores estudaram a relação entre o uso de um chatbot e a solidão. Você quer conferir como eles chegaram àquela conclusão. Ao abrir a referência, encontra uma conversa sobre os resultados. É uma leitura útil, mas onde estão os participantes, as perguntas e os limites da pesquisa?</p><p>A orientação editorial do Blog GEB é dar preferência às versões publicadas em português, especialmente as brasileiras. Isso vale para livros, artigos científicos, guias e documentos técnicos. Quando uma fonte essencial só é localizada em outra língua, a referência deve indicar o idioma e explicar em português o que aquela fonte sustenta.</p><h2>Três caminhos para conferir a informação</h2><p>Uma adaptação oficial pode ser especialmente valiosa para uso prático. A OPAS disponibiliza uma versão brasileira do guia da OMS Faça o que importa em tempos de estresse. Nela, o leitor encontra inclusive exercícios de áudio em português. A indicação de adaptação esclarece de que material se trata.</p><p>Em um artigo científico, procure o título, os autores, o periódico e o identificador DOI. Na SciELO, por exemplo, é possível consultar em português o texto de Cristiane Fumo-dos-Santos e Juliana Carvalho Ferreira sobre fatores que interferem na interpretação de associações em estudos observacionais.</p><p>Já o episódio da MIT Technology Review Brasil sobre ChatGPT e bem-estar emocional oferece uma discussão jornalística em português. Para conferir a metodologia da pesquisa comentada, é preciso voltar ao trabalho que deu origem à pauta.</p><h2>Faça a pergunta caber na evidência</h2><p>Ao encontrar a expressão “está associado”, desconfie de um resumo que a transforma em “provoca”. Uma terceira condição pode influenciar as duas variáveis observadas. O artigo da SciELO explica esse problema com exemplos.</p><p>A melhor maneira de usar a lista de fontes é escolher uma afirmação importante para sua decisão e verificar se o documento permite sustentá-la com as mesmas palavras.</p><section data-geb-component=\"cta\"><h3>Encontrou uma referência difícil de consultar?</h3><p>Use o contato institucional do GEB para informar o título do artigo e indicar qual fonte ou trecho precisa de esclarecimento.</p><a class=\"component-button\" href=\"https://grupoeduardabispo.com.br/\">Acessar o contato institucional</a></section>",
+  "referenciasPublicas": [
+    "ORGANIZAÇÃO MUNDIAL DA SAÚDE. Faça o que importa em tempos de estresse. Guia ilustrado, versão adaptada para o Brasil. OPAS, [s.d.]. Acesso em: 11 dez. 2026. https://www.paho.org/pt/documentos/faca-que-importa-em-tempos-estresse-guia-ilustrado-versao-adaptada-para-brasil",
+    "FUMO-DOS-SANTOS, Cristiane e FERREIRA, Juliana Carvalho. Lidando com fatores de confusão em estudos observacionais. Jornal Brasileiro de Pneumologia, v. 49, n. 4, 2023. DOI 10.36416/1806-3756/e20230281. Acesso em: 11 dez. 2026. https://www.scielo.br/j/jbpneu/a/zNN5RQR4RTNvXnhCyHFg3NM/?lang=pt",
+    "MIT TECHNOLOGY REVIEW BRASIL. Como o ChatGPT afeta nosso bem-estar emocional. Podcast, 1 abr. 2025. Acesso em: 11 dez. 2026. https://mittechreview.com.br/chatgpt-bem-estar-emocional/"
+  ]
+}

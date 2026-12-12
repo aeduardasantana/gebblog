@@ -1,0 +1,31 @@
+{
+  "titulo": "Duas compras para o mesmo pedido. Até onde investigar com os 5 Porquês?",
+  "subtitulo": "Uma nota duplicada pode esconder duas rotas de aprovação. Aprenda a testar cada explicação antes de mudar o processo de compras.",
+  "slug": "cinco-porques-pedido-compra-duplicado",
+  "resumo": "Uma nota duplicada pode esconder duas rotas de aprovação. Aprenda a testar cada explicação antes de mudar o processo de compras.",
+  "categoria": "Empresarial",
+  "categorias": [
+    "Empresarial"
+  ],
+  "tags": [
+    "5 Porquês",
+    "compras",
+    "processos"
+  ],
+  "generoEditorial": "Explicativo/guia",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "08/12/2026",
+  "dataEditorialISO": "2026-12-08",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "Duas compras para o mesmo pedido. Até onde investigar com os 5 Porquês?",
+  "descricaoSEO": "Uma nota duplicada pode esconder duas rotas de aprovação. Aprenda a testar cada explicação antes de mudar o processo de compras.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/cinco-porques-pedido-compra-duplicado/",
+  "conteudoHTML": "<p>Duas caixas iguais chegam ao estoque. O fornecedor mostra dois pedidos autorizados. Compras garante que recebeu uma única solicitação. Antes de perguntar quem errou, coloque os registros lado a lado.</p><p>O Guia de Gestão de Riscos do Ministério da Gestão apresenta a técnica dos 5 Porquês para investigar causas. Uma forma de aplicá-la é exigir uma evidência para passar de uma pergunta à seguinte.</p><h2>Siga o número do pedido</h2><p>Neste exemplo fictício, houve duas compras porque saíram duas autorizações. Os horários de emissão confirmam isso. Por que havia duas autorizações? Uma veio do sistema e outra de uma mensagem encaminhada pela supervisão.</p><p>Por que o segundo canal foi usado? A pessoa que solicitou a compra não recebeu confirmação. Por que ela não recebeu? O recibo chegou apenas ao supervisor. Por que o reenvio virou outra compra? A equipe cadastrou a mensagem como um pedido novo porque ela chegou sem o identificador original.</p><p>Agora há dois pontos para testar. A confirmação pode chegar a quem abriu a solicitação. E quem recebe um pedido por mensagem pode localizar o registro antes de autorizar outra compra.</p><h2>E se os documentos contarem outra história?</h2><p>Se houver um único pedido autorizado e duas entregas, interrompa a sequência. A investigação muda para faturamento e expedição. Seguir o roteiro anterior só produziria uma explicação convincente para um fato que não ocorreu.</p><p>Na próxima semana, acompanhe uma solicitação do início ao recebimento. Anote onde o identificador desaparece. Esse é um bom lugar para começar a corrigir o fluxo.</p><section data-geb-component=\"cta\"><h3>Reveja o caminho de uma compra</h3><p>O GEB Empresarial atua na organização dos processos. Apresente as etapas em que sua equipe perde a referência do pedido original.</p><a class=\"component-button\" href=\"https://gebempresarial.grupoeduardabispo.com.br/\">Explorar apoio à gestão</a></section>",
+  "referenciasPublicas": [
+    "BRASIL. Ministério da Gestão e da Inovação em Serviços Públicos. Guia de gestão de riscos MGI. 1. ed. Brasília, DF, 2024. Anexo IV. Acesso em: 11 dez. 2026. https://www.gov.br/gestao/pt-br/acesso-a-informacao/estrategia-e-governanca/estrutura-de-governanca/citarc/guia_gr_mgi.pdf#page=46",
+    "BRASIL. Ministério dos Transportes, Portos e Aviação Civil. Mapeamento de processos. Boas práticas de governança e gestão, [s.d.]. Acesso em: 11 dez. 2026. https://www.gov.br/transportes/pt-br/pt-br/centrais-de-conteudo/mapeamento-de-processos-pdf/%40%40download/file/mapeamento_de_processos.pdf#page=50"
+  ]
+}

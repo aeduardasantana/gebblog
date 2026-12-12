@@ -1,0 +1,31 @@
+{
+  "titulo": "AzulGPT e a avaliação que recebeu elogio e reclamação ao mesmo tempo",
+  "subtitulo": "Ao classificar comentários com IA, uma empresa pode perder o motivo da insatisfação. Veja como testar se a ferramenta preserva os dois lados.",
+  "slug": "azulgpt-classificar-comentarios-clientes-sem-perder-criticas",
+  "resumo": "Ao classificar comentários com IA, uma empresa pode perder o motivo da insatisfação. Veja como testar se a ferramenta preserva os dois lados.",
+  "categoria": "Tecnologia",
+  "categorias": [
+    "Tecnologia"
+  ],
+  "tags": [
+    "LLM",
+    "AzulGPT",
+    "experiência do cliente",
+    "classificação"
+  ],
+  "generoEditorial": "Análise",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "09/12/2026",
+  "dataEditorialISO": "2026-12-09",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "AzulGPT e a avaliação que recebeu elogio e reclamação ao mesmo tempo",
+  "descricaoSEO": "Ao classificar comentários com IA, uma empresa pode perder o motivo da insatisfação. Veja como testar se a ferramenta preserva os dois lados.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/azulgpt-classificar-comentarios-clientes-sem-perder-criticas/",
+  "conteudoHTML": "<p>“A atendente foi maravilhosa. Pena que precisei ligar quatro vezes.” Se um painel classificar esse comentário apenas como positivo, a dificuldade de resolver a solicitação desaparece. Se marcar apenas negativo, o mérito da profissional some junto.</p><p>Em 2024, no anúncio do AzulGPT publicado pela Microsoft, a direção de tecnologia da Azul relatou que a categorização de avaliações de clientes e respostas de NPS, pesquisa de recomendação, passou de semanas para minutos. A plataforma foi construída com o serviço Azure OpenAI. É uma informação da empresa sobre velocidade de classificação. A publicação não permite atribuir à sua equipe o mesmo ganho.</p><h2>Como conferir o que o modelo deixou de fora</h2><p>Use comentários fictícios como o da abertura para avaliar um grande modelo de linguagem (LLM). Comece pedindo uma classificação única. Depois, solicite que separe cada aspecto mencionado, indique a avaliação correspondente e copie apenas o trecho que justifica a escolha.</p><p>Para a frase inicial, a resposta esperada contempla cordialidade, com avaliação favorável, e necessidade de contatos repetidos, com avaliação desfavorável. A causa das quatro ligações continua desconhecida. O modelo extrapolaria se culpasse a atendente ou atribuísse o problema ao aplicativo.</p><p>Inclua um comentário curto como “Resolvido”. A ferramenta deveria reconhecer o desfecho sem inventar uma opinião sobre simpatia ou tempo de espera.</p><h2>Leve o resultado até quem pode agir</h2><p>Antes de adotar a classificação, escolha uma amostra que a equipe já tenha analisado em ambiente autorizado. Compare os temas que os leitores humanos encontraram com os que a ferramenta deixou escapar. Considere o custo de rever comentários ambíguos e proteja a identidade dos clientes.</p><p>No exemplo inicial, a supervisão pode reconhecer a atendente enquanto a área de processos investiga as quatro ligações. É essa segunda decisão que uma etiqueta única poderia impedir.</p><section data-geb-component=\"cta\"><h3>Descubra o que os clientes pedem nas avaliações</h3><p>Apresente ao GEB Tecnologia os tipos de retorno que sua empresa recebe e discuta uma automação para organizar a análise da equipe.</p><a class=\"component-button\" href=\"https://gebtecnologia.grupoeduardabispo.com.br/\">Apresentar uma ideia de automação</a></section>",
+  "referenciasPublicas": [
+    "MICROSOFT. Azul lança ferramenta de inteligência artificial própria em colaboração com Microsoft e Avanade. 3 jun. 2024. Acesso em: 11 dez. 2026. https://news.microsoft.com/source/latam/company-news-pt-br/azul-lanca-ferramenta-de-inteligencia-artificial-propria-em-colaboracao-com-microsoft-e-avanade/?lang=pt-br"
+  ]
+}

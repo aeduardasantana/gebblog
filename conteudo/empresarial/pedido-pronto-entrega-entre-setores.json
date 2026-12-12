@@ -1,0 +1,30 @@
+{
+  "titulo": "Vendas marcou o pedido como pronto. Por que a operação devolveu?",
+  "subtitulo": "Desenhe a passagem entre setores a partir de um pedido real e estabeleça o que precisa chegar para o próximo trabalho começar.",
+  "slug": "pedido-pronto-entrega-entre-setores",
+  "resumo": "Desenhe a passagem entre setores a partir de um pedido real e estabeleça o que precisa chegar para o próximo trabalho começar.",
+  "categoria": "Empresarial",
+  "categorias": [
+    "Empresarial"
+  ],
+  "tags": [
+    "processos",
+    "integração de equipes",
+    "operações"
+  ],
+  "generoEditorial": "Análise",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "09/12/2026",
+  "dataEditorialISO": "2026-12-09",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "Vendas marcou o pedido como pronto. Por que a operação devolveu?",
+  "descricaoSEO": "Desenhe a passagem entre setores a partir de um pedido real e estabeleça o que precisa chegar para o próximo trabalho começar.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/pedido-pronto-entrega-entre-setores/",
+  "conteudoHTML": "<p>Na tela de vendas, o pedido está verde. Na produção, um funcionário telefona ao cliente para pedir a medida que falta. Enquanto isso, o prazo prometido continua correndo. Para uma área, “pronto” significava que o cliente aceitou o preço. Para outra, significava que já era possível fabricar.</p><h2>Faça o mapa de trás para a frente</h2><p>O material de mapeamento de processos do Ministério dos Transportes organiza a análise a partir das entradas, das atividades e das saídas. Na passagem entre setores, comece perguntando ao destinatário o que ele precisa receber para executar a primeira tarefa.</p><p>Escolha um pedido devolvido e abra os documentos usados naquele dia. Peça à produção que mostre qual decisão ficou impedida. Pergunte a vendas em qual momento a informação poderia ter sido obtida e se o cliente tinha condições de fornecê-la.</p><p>Nesse exemplo, uma medida precisa depende de visita técnica. Criar mais um campo obrigatório na venda poderia incentivar o preenchimento com uma estimativa. A equipe decide separar os estados “preço aceito”, “medição agendada” e “liberado para fabricar”.</p><h2>Teste a passagem sem explicação extra</h2><p>Entregue o próximo pedido a um colega que não acompanhou a negociação. Ele consegue identificar o que já está decidido, quem faz a medição e em que momento pode iniciar a fabricação?</p><p>Se ainda for preciso procurar uma mensagem privada para responder, incorpore essa informação ao registro compartilhado. Nas próximas entregas, conte as devoluções por falta de dados e observe se a mudança reduziu a espera do cliente.</p><section data-geb-component=\"cta\"><h3>Acerte a passagem entre as áreas</h3><p>Conheça o apoio do GEB Empresarial à organização de processos e ao desenvolvimento das equipes envolvidas na entrega.</p><a class=\"component-button\" href=\"https://gebempresarial.grupoeduardabispo.com.br/\">Conhecer soluções para equipes</a></section>",
+  "referenciasPublicas": [
+    "BRASIL. Ministério dos Transportes, Portos e Aviação Civil. Mapeamento de processos. Boas práticas de governança e gestão, [s.d.]. Acesso em: 11 dez. 2026. https://www.gov.br/transportes/pt-br/pt-br/centrais-de-conteudo/mapeamento-de-processos-pdf/%40%40download/file/mapeamento_de_processos.pdf#page=50"
+  ]
+}

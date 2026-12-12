@@ -1,0 +1,32 @@
+{
+  "titulo": "Quando o chatbot deve chamar uma pessoa? O caso do Nubank",
+  "subtitulo": "O banco usa IA para atender clientes e apoiar atendentes. Veja como testar se uma transferência preserva o que o cliente já explicou.",
+  "slug": "nubank-llm-atendimento-hora-de-passar-para-pessoa",
+  "resumo": "O banco usa IA para atender clientes e apoiar atendentes. Veja como testar se uma transferência preserva o que o cliente já explicou.",
+  "categoria": "Tecnologia",
+  "categorias": [
+    "Tecnologia"
+  ],
+  "tags": [
+    "LLM",
+    "Nubank",
+    "atendimento",
+    "experiência do cliente"
+  ],
+  "generoEditorial": "Análise",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "11/12/2026",
+  "dataEditorialISO": "2026-12-11",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "Quando o chatbot deve chamar uma pessoa? O caso do Nubank",
+  "descricaoSEO": "O banco usa IA para atender clientes e apoiar atendentes. Veja como testar se uma transferência preserva o que o cliente já explicou.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/nubank-llm-atendimento-hora-de-passar-para-pessoa/",
+  "conteudoHTML": "<p>Você explica o problema ao assistente virtual, confirma dois dados e recebe um número de protocolo. Quando finalmente chega a uma pessoa, a primeira pergunta é “O que aconteceu?”. A empresa pode ter economizado tempo na triagem e devolvido todo o trabalho ao cliente.</p><p>O caso do Nubank oferece uma pista para avaliar esse tipo de projeto. No relato publicado pela OpenAI, o banco emprega um grande modelo de linguagem (LLM) em dois lugares distintos do atendimento. Um assistente conversa diretamente com o cliente. Um copiloto organiza o histórico e sugere respostas para quem assume a conversa.</p><h2>O número que merece uma segunda pergunta</h2><p>A descrição do fornecedor menciona até cinco interações automáticas antes do encaminhamento no fluxo relatado. Seria um erro adotar esse limite como meta universal. Uma pessoa que pediu atendimento humano na primeira mensagem e outra que está resolvendo uma dúvida simples na quarta precisam de caminhos diferentes.</p><p>O relato dá visibilidade ao desenho do serviço, mas não fornece uma comparação independente com a sua operação. Para definir o limite, observe o que acontece com o pedido inteiro.</p><h2>Um teste de transferência que cabe numa demonstração</h2><p>Use um caso fictício, sem números reais de conta ou cadastro. Escreva “Pedi a troca de endereço, recebi confirmação, mas o pedido ainda mostra o anterior. Já conferi o aplicativo. Preciso falar com alguém”.</p><p>Peça para ver a tela que chega ao atendente. Um resumo útil registraria a solicitação, a confirmação relatada, a divergência ainda visível e a etapa já tentada. Se aparecer “endereço atualizado com sucesso”, o modelo transformou a versão do cliente em uma conclusão que o sistema ainda precisa verificar.</p><p>Repita o exercício com uma correção no meio do diálogo. Observe se a informação antiga reaparece. Pergunte quem pode corrigir o registro e quais dados a equipe realmente precisa receber.</p><p>Na avaliação, acompanhe o tempo até a solução, o número de vezes que o cliente repetiu uma informação e os retornos pelo mesmo problema. Um chat encerrado em segundos pode ter deixado um atendimento de vários dias pela frente.</p><section data-geb-component=\"cta\"><h3>Revise a passagem do chat para a equipe</h3><p>Apresente ao GEB Tecnologia o percurso de uma solicitação para discutir a integração entre atendimento, registro e automação.</p><a class=\"component-button\" href=\"https://gebtecnologia.grupoeduardabispo.com.br/\">Apresentar meu fluxo de atendimento</a></section>",
+  "referenciasPublicas": [
+    "OPENAI. Nubank eleva a experiência do cliente com a OpenAI. [s.d.]. Acesso em: 11 dez. 2026. https://openai.com/pt-BR/index/nubank/",
+    "OPENAI. O ChatGPT diz a verdade? Central de Ajuda, [s.d.]. Acesso em: 11 dez. 2026. https://help.openai.com/pt-br/articles/8313428-does-chatgpt-tell-the-truth"
+  ]
+}

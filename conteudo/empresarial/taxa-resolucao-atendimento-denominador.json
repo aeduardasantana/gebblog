@@ -1,0 +1,30 @@
+{
+  "titulo": "Como duas equipes chegam a 80% e 60% com os mesmos atendimentos?",
+  "subtitulo": "Um exemplo com vinte pedidos mostra por que o denominador do indicador muda a leitura do desempenho.",
+  "slug": "taxa-resolucao-atendimento-denominador",
+  "resumo": "Um exemplo com vinte pedidos mostra por que o denominador do indicador muda a leitura do desempenho.",
+  "categoria": "Empresarial",
+  "categorias": [
+    "Empresarial"
+  ],
+  "tags": [
+    "indicadores",
+    "gestão",
+    "atendimento"
+  ],
+  "generoEditorial": "Explicativo/guia",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "10/12/2026",
+  "dataEditorialISO": "2026-12-10",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "Como duas equipes chegam a 80% e 60% com os mesmos atendimentos?",
+  "descricaoSEO": "Um exemplo com vinte pedidos mostra por que o denominador do indicador muda a leitura do desempenho.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/taxa-resolucao-atendimento-denominador/",
+  "conteudoHTML": "<p>Na reunião de resultados, a supervisão apresenta 80% de resolução no primeiro contato. O relatório da direção mostra 60%. Os dois cálculos usam os mesmos vinte pedidos. Antes de procurar um erro na planilha, peça que cada equipe leia a pergunta que tentou responder.</p><h2>Refaça a conta</h2><p>Neste exemplo, vinte pedidos entraram na segunda-feira. Até sexta, quinze tinham sido encerrados. Doze desses quinze foram resolvidos logo na primeira conversa.</p><p>A supervisão dividiu doze por quinze. Entre os pedidos encerrados, 80% tiveram solução no primeiro contato. A direção dividiu doze por vinte. Entre todos os pedidos recebidos no período, 60% já tinham uma solução registrada nesse primeiro contato.</p><p>Os cinco pedidos em aberto explicam a diferença. Excluí-los permite observar o perfil das conclusões. Mantê-los no total ajuda a acompanhar a experiência de quem entrou na fila. As duas perguntas merecem nomes distintos.</p><h2>Registre a regra antes da próxima reunião</h2><p>A cartilha do Hospital das Clínicas da UFPE sobre gestão por indicadores apresenta a ficha de indicador como registro dos elementos que orientam a medição, entre eles a fórmula. Escreva o que entra no numerador, qual é o conjunto de referência e a data de corte. Indique a origem dos dados e quem refaz a conta.</p><p>Decidam também o que acontece quando um cliente reabre o chamado. Recalculem a semana anterior usando a regra acordada antes de anunciar uma melhora. Assim, uma mudança de critério ficará visível para quem lê a série histórica.</p><section data-geb-component=\"cta\"><h3>Dê à equipe uma medida que todos entendam</h3><p>O GEB Empresarial atua em gestão e processos. Apresente o indicador que tem gerado decisões divergentes entre as áreas.</p><a class=\"component-button\" href=\"https://gebempresarial.grupoeduardabispo.com.br/\">Conversar sobre gestão de processos</a></section>",
+  "referenciasPublicas": [
+    "HOSPITAL DAS CLÍNICAS DA UFPE. Iniciando a gestão por indicadores do zero. Recife, dez. 2023. Acesso em: 11 dez. 2026. https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-nordeste/hc-ufpe/governanca/gestao-por-indicadores/cartilhas/iniciando-a-gestao-por-indicadores-do-zero.pdf#page=26"
+  ]
+}

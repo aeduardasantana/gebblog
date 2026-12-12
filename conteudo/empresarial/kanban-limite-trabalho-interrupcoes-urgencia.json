@@ -1,0 +1,30 @@
+{
+  "titulo": "Chegou um pedido urgente. Qual entrega vai esperar?",
+  "subtitulo": "Uma regra de capacidade ajuda a negociar prioridades sem deixar a equipe com uma lista crescente de tarefas interrompidas.",
+  "slug": "kanban-limite-trabalho-interrupcoes-urgencia",
+  "resumo": "Uma regra de capacidade ajuda a negociar prioridades sem deixar a equipe com uma lista crescente de tarefas interrompidas.",
+  "categoria": "Empresarial",
+  "categorias": [
+    "Empresarial"
+  ],
+  "tags": [
+    "Kanban",
+    "prioridades",
+    "gestão de equipe"
+  ],
+  "generoEditorial": "Explicativo/guia",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "11/12/2026",
+  "dataEditorialISO": "2026-12-11",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "Chegou um pedido urgente. Qual entrega vai esperar?",
+  "descricaoSEO": "Uma regra de capacidade ajuda a negociar prioridades sem deixar a equipe com uma lista crescente de tarefas interrompidas.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/kanban-limite-trabalho-interrupcoes-urgencia/",
+  "conteudoHTML": "<p>Às 16h, há três propostas em elaboração. A diretora pede uma quarta para o dia seguinte. O analista responde “pode deixar” e começa a nova proposta. A primeira só voltará à sua mesa quando o cliente cobrar.</p><p>A próxima urgência pode ter um desfecho diferente se a equipe souber responder, no momento do pedido, qual compromisso está prestes a mudar.</p><h2>Torne a capacidade visível</h2><p>O Guia Kanban em português apresenta o controle do trabalho em andamento como uma forma de orientar quando puxar um novo item. Numa equipe comercial, o primeiro passo é definir quando uma proposta começa e o que precisa acontecer para considerá-la concluída.</p><p>Suponha um limite experimental de três propostas em elaboração. Ao chegar a quarta, verifique se alguma das atuais está perto de terminar e se alguém pode ajudar a concluí-la. Uma proposta parada à espera de informação continua ocupando espaço enquanto permanecer nessa etapa.</p><h2>Negocie a exceção com quem pode decidir</h2><p>Uma resposta possível à diretora seria “Para entregar amanhã, precisamos passar a proposta da unidade Sul para quinta. Você confirma essa troca ou prefere receber uma versão preliminar da nova?”.</p><p>Anote a decisão no quadro e avise quem depende do prazo anterior. Se a gestão autorizar uma exceção ao limite, torne-a visível e combine quando a equipe voltará à capacidade acordada.</p><p>Na revisão da semana, observe quantos trabalhos foram interrompidos e quantos atrasaram. Se quase toda solicitação exige exceção, investigue a origem dos pedidos e reveja a regra com a equipe antes de aumentar o limite.</p><section data-geb-component=\"cta\"><h3>Organize prioridades com a equipe</h3><p>Leve ao GEB Empresarial os conflitos de prazo entre setores e conheça a atuação em gestão e desenvolvimento de pessoas.</p><a class=\"component-button\" href=\"https://gebempresarial.grupoeduardabispo.com.br/\">Ver apoio à gestão de equipes</a></section>",
+  "referenciasPublicas": [
+    "KANBAN GUIDES. O Guia Kanban. Versão brasileira, dez. 2020. Acesso em: 11 dez. 2026. https://kanbanguides.org/wp-content/uploads/2021/10/Kanban-Guide-PT-BR.pdf#page=9"
+  ]
+}

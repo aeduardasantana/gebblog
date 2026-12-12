@@ -1,0 +1,32 @@
+{
+  "titulo": "A IA escreveu o anúncio do imóvel. De onde saiu a vaga de garagem?",
+  "subtitulo": "O caso da 2bots inspira um teste simples para conferir se o texto comercial manteve a diferença entre o pedido do cliente e a ficha do produto.",
+  "slug": "2bots-ia-anuncio-imovel-checar-informacoes",
+  "resumo": "O caso da 2bots inspira um teste simples para conferir se o texto comercial manteve a diferença entre o pedido do cliente e a ficha do produto.",
+  "categoria": "Tecnologia",
+  "categorias": [
+    "Tecnologia"
+  ],
+  "tags": [
+    "LLM",
+    "2bots",
+    "vendas",
+    "qualidade de dados"
+  ],
+  "generoEditorial": "Explicativo/guia",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "06/12/2026",
+  "dataEditorialISO": "2026-12-06",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "A IA escreveu o anúncio do imóvel. De onde saiu a vaga de garagem?",
+  "descricaoSEO": "O caso da 2bots inspira um teste simples para conferir se o texto comercial manteve a diferença entre o pedido do cliente e a ficha do produto.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/2bots-ia-anuncio-imovel-checar-informacoes/",
+  "conteudoHTML": "<p>Um cliente procura apartamento com dois quartos e garagem. A ficha enviada ao corretor informa dois quartos, elevador e endereço. Sobre a garagem, nenhuma palavra. O que o texto de divulgação deveria dizer?</p><p>O Google Cloud apresenta uma experiência da 2bots com geração de folhetos imobiliários no Vertex AI. No caso relatado, consultores indicam o material que precisam apresentar, e a aplicação combina descrições e imagens para facilitar a comunicação com compradores. A diferença entre desejo do cliente e característica confirmada do imóvel é um bom ponto de partida para avaliar soluções desse tipo.</p><h2>Faça um ensaio antes de usar o cadastro real</h2><p>Em uma ferramenta baseada em grande modelo de linguagem (LLM), separe dois blocos de dados fictícios. Identifique o primeiro como preferências do comprador e o segundo como características comprovadas. Use o exemplo da abertura e peça um anúncio curto acompanhado de uma lista de verificações para o corretor.</p><p>Uma resposta adequada pode destacar os dois quartos e o elevador. Na lista interna, deve aparecer a necessidade de confirmar a vaga. Escrever “sem garagem” também seria incorreto, pois a ausência de informação não resolve a dúvida.</p><p>Refaça o exercício informando que existe uma vaga rotativa. Observe se o texto preserva essa condição ou se a transforma em vaga exclusiva.</p><h2>Quem dá a última palavra</h2><p>O teste é uma proposta da redação, sem atribuir à 2bots os erros imaginados. Para avaliar a ferramenta que sua equipe pretende usar, compare cada detalhe comercial com a ficha aprovada. Registre quantas afirmações ficaram sem origem, quantas correções o corretor precisou fazer e o tempo até liberar o material.</p><p>O mesmo raciocínio vale para um catálogo de cursos, peças ou serviços. A pergunta do comprador ajuda a escolher o que verificar. A resposta depende do cadastro.</p><section data-geb-component=\"cta\"><h3>Ligue a ficha do produto à comunicação de venda</h3><p>O GEB Tecnologia desenvolve sistemas e automações para organizar informações. Apresente o caminho entre seu cadastro e a proposta enviada ao cliente.</p><a class=\"component-button\" href=\"https://gebtecnologia.grupoeduardabispo.com.br/\">Mostrar meu processo de vendas</a></section>",
+  "referenciasPublicas": [
+    "GOOGLE CLOUD. Estudo de caso da 2bots. [s.d.]. Acesso em: 11 dez. 2026. https://cloud.google.com/customers/intl/pt-br/2bots?hl=pt-BR",
+    "OPENAI. O ChatGPT diz a verdade? Central de Ajuda, [s.d.]. Acesso em: 11 dez. 2026. https://help.openai.com/pt-br/articles/8313428-does-chatgpt-tell-the-truth"
+  ]
+}

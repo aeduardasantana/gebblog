@@ -1,0 +1,32 @@
+{
+  "titulo": "Antes de colar a conversa inteira no chat, o que você quer entender?",
+  "subtitulo": "A liberdade de desabafar com uma IA pode levar à exposição de outra pessoa. Uma pergunta mais curta preserva a intimidade dos dois.",
+  "slug": "desabafo-ia-confianca-privacidade-conversa",
+  "resumo": "A liberdade de desabafar com uma IA pode levar à exposição de outra pessoa. Uma pergunta mais curta preserva a intimidade dos dois.",
+  "categoria": "Desenvolvimento",
+  "categorias": [
+    "Desenvolvimento"
+  ],
+  "tags": [
+    "Eduarda Decodifica",
+    "privacidade",
+    "confiança",
+    "LLM"
+  ],
+  "generoEditorial": "Explicativo/guia",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "08/12/2026",
+  "dataEditorialISO": "2026-12-08",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "Antes de colar a conversa inteira no chat, o que você quer entender?",
+  "descricaoSEO": "A liberdade de desabafar com uma IA pode levar à exposição de outra pessoa. Uma pergunta mais curta preserva a intimidade dos dois.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/desabafo-ia-confianca-privacidade-conversa/",
+  "conteudoHTML": "<p>Você releu a conversa três vezes. Uma frase pareceu fria. Antes de perguntar à pessoa o que ela quis dizer, surge a vontade de enviar uma captura de tela à inteligência artificial e pedir uma opinião imparcial.</p><p>A imagem inclui o nome de quem escreveu, uma fotografia, o motivo de uma ausência e uma história de família. O que você queria entender cabia em uma linha. O que está prestes a compartilhar pertence a mais gente.</p><h2>A sensação de falar em segredo</h2><p>É possível sentir alívio ao desabafar sem interrupção ou constrangimento. Essa experiência merece ser levada a sério. Já o destino do que você escreve depende do serviço, das configurações e de eventuais integrações usadas na conversa.</p><p>Um exemplo concreto vem da Central de Ajuda da OpenAI. Segundo a documentação, uma cópia de uma conversa temporária do ChatGPT pode ser mantida por até 30 dias para fins de segurança. Dados enviados a terceiros por ações de um GPT seguem as políticas do destinatário. São condições desse produto, sujeitas a atualização. A sensação de confidencialidade, sozinha, não informa essas condições.</p><h2>Troque o pedido de veredito por uma pergunta sua</h2><p>Experimente escrever fora do aplicativo o fato que incomodou, sua interpretação e a pergunta que ficou. “A pessoa disse que falaria depois. Entendi que meu assunto era um peso. Quero saber se ela ainda pode conversar hoje.”</p><p>Se quiser usar um modelo de linguagem, ou LLM, peça ajuda apenas para formular um convite curto, sem nomes, imagens ou transcrição. Uma possibilidade é “Quando você disse depois, estava pensando em hoje ou em outro dia? Quero conseguir me organizar”.</p><p>A resposta que faltava dependia de uma informação que só aquela pessoa tinha. Preservar a intimidade de ambos começa por perceber qual pergunta precisa chegar a quem.</p><section data-geb-component=\"cta\"><h3>Entenda o que se repete nas conversas</h3><p>Leve uma situação que trouxe insegurança à Análise inicial com Eduarda Bispo para identificar o que você deseja compreender e comunicar.</p><a class=\"component-button\" href=\"https://aeduardabispo.com.br/\">Conhecer a Análise inicial</a></section>",
+  "referenciasPublicas": [
+    "OPENAI. Chat temporário no ChatGPT. Central de Ajuda, [s.d.]. Acesso em: 11 dez. 2026. https://help.openai.com/pt-br/articles/8914046-temporary-chat-in-chatgpt",
+    "OPENAI. Aprimoramento das respostas do ChatGPT em conversas delicadas. 2025. Acesso em: 11 dez. 2026. https://openai.com/pt-BR/index/strengthening-chatgpt-responses-in-sensitive-conversations/"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "titulo": "O cliente pediu orçamento e sumiu. Como testar a primeira resposta?",
+  "subtitulo": "Um ciclo PDCA permite comparar mensagens de atendimento sem confundir resposta, proposta e venda.",
+  "slug": "pdca-testar-mensagem-orcamento",
+  "resumo": "Um ciclo PDCA permite comparar mensagens de atendimento sem confundir resposta, proposta e venda.",
+  "categoria": "Empresarial",
+  "categorias": [
+    "Empresarial"
+  ],
+  "tags": [
+    "PDCA",
+    "vendas",
+    "atendimento"
+  ],
+  "generoEditorial": "Explicativo/guia",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "07/12/2026",
+  "dataEditorialISO": "2026-12-07",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "O cliente pediu orçamento e sumiu. Como testar a primeira resposta?",
+  "descricaoSEO": "Um ciclo PDCA permite comparar mensagens de atendimento sem confundir resposta, proposta e venda.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/pdca-testar-mensagem-orcamento/",
+  "conteudoHTML": "<p>Uma pessoa pergunta o preço de um serviço. Recebe a apresentação da empresa, três arquivos e uma ficha de cadastro antes de saber se está no lugar certo. Depois, silêncio. O gestor conclui que o contato não tinha interesse. Como testar se o próprio atendimento criou uma dificuldade?</p><p>O ciclo PDCA, apresentado em material de formação do Sebrae e da Abrasel, organiza uma mudança em quatro movimentos. Para usá-lo aqui, escolha uma dúvida comercial que apareça com frequência.</p><h2>Planeje o que vai mudar</h2><p>Separe os contatos que pediram orçamento para o mesmo serviço e registre quantos chegaram à etapa de receber uma proposta. Formule uma hipótese verificável. A ficha completa pode estar sendo pedida cedo demais.</p><h2>Experimente uma resposta menor</h2><p>No próximo grupo comparável, explique de que depende o preço e peça apenas a informação que muda o cálculo. Para um orçamento de evento, uma primeira pergunta útil poderia ser “Qual é a duração prevista?”. Mantenha o canal e a equipe tão semelhantes quanto possível.</p><h2>Confira o que veio depois</h2><p>Conte quantas conversas avançaram para a proposta entre todos os pedidos recebidos. Observe também quantos orçamentos precisaram ser refeitos por falta de informação. Um aumento nas mensagens respondidas pode coexistir com uma queda na qualidade da proposta.</p><h2>Decida o que fica</h2><p>Se a resposta curta favoreceu o avanço sem ampliar erros, documente o texto e as situações em que cabe pedir dados adicionais. Se o perfil dos contatos mudou muito ou a amostra foi pequena, repita o teste antes de atribuir o resultado à mensagem.</p><p>O ganho imediato é saber em qual etapa a equipe precisa mexer quando o próximo pedido chegar.</p><section data-geb-component=\"cta\"><h3>Melhore o primeiro contato comercial</h3><p>O GEB Empresarial trabalha com processos e desenvolvimento de equipes. Leve o ponto em que a conversa com o cliente costuma parar.</p><a class=\"component-button\" href=\"https://gebempresarial.grupoeduardabispo.com.br/\">Conhecer a atuação empresarial</a></section>",
+  "referenciasPublicas": [
+    "ABRASEL, SEBRAE e MINISTÉRIO DO TURISMO. O ciclo PDCA. Formação de Multiplicadores para atuação no local de trabalho, [s.d.]. Acesso em: 11 dez. 2026. https://bibliotecas.sebrae.com.br/chronus/ARQUIVOS_CHRONUS/bds/bds.nsf/49B285DDC24D11EF83257625007892D4/%24File/NT00041F72.pdf#page=4",
+    "HOSPITAL DAS CLÍNICAS DA UFPE. Iniciando a gestão por indicadores do zero. Recife, dez. 2023. Acesso em: 11 dez. 2026. https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-nordeste/hc-ufpe/governanca/gestao-por-indicadores/cartilhas/iniciando-a-gestao-por-indicadores-do-zero.pdf#page=26"
+  ]
+}

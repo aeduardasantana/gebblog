@@ -1,0 +1,32 @@
+{
+  "titulo": "Você enviaria o pedido de desculpas que a IA escreveu por você?",
+  "subtitulo": "Uma mensagem bem redigida pode esconder uma promessa difícil de cumprir. Teste o texto antes de enviá-lo a quem se magoou.",
+  "slug": "pedir-desculpas-com-ia-reparar-erro",
+  "resumo": "Uma mensagem bem redigida pode esconder uma promessa difícil de cumprir. Teste o texto antes de enviá-lo a quem se magoou.",
+  "categoria": "Desenvolvimento",
+  "categorias": [
+    "Desenvolvimento"
+  ],
+  "tags": [
+    "emoções",
+    "responsabilidade",
+    "comunicação",
+    "LLM"
+  ],
+  "generoEditorial": "Informativo/editorial",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "06/12/2026",
+  "dataEditorialISO": "2026-12-06",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "Você enviaria o pedido de desculpas que a IA escreveu por você?",
+  "descricaoSEO": "Uma mensagem bem redigida pode esconder uma promessa difícil de cumprir. Teste o texto antes de enviá-lo a quem se magoou.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/pedir-desculpas-com-ia-reparar-erro/",
+  "conteudoHTML": "<p>“Prometo que isso nunca mais vai acontecer.” A frase encerra o pedido de desculpas que apareceu na tela. Você perdeu uma reunião da escola, a outra pessoa precisou sair do trabalho às pressas e agora tem nas mãos uma mensagem impecável. Só falta saber como vai cumprir a promessa.</p><p>Conforme o estudo da OpenAI sobre o uso do ChatGPT, escrever e revisar textos faz parte da rotina de muitos usuários. Pedir ajuda a um modelo de linguagem (LLM) para encontrar palavras pode destravar uma conversa difícil. A escolha dos compromissos continua com quem assina a mensagem.</p><h2>Leia o texto como se fosse recebê-lo amanhã</h2><p>Sublinhe os verbos que exigem uma ação sua. Em “vou me organizar melhor”, o que muda na próxima terça-feira? Se a resposta depender de uma agenda que você ainda não consultou ou da disponibilidade de outra pessoa, ajuste a frase.</p><p>Depois, procure qualquer trecho que fale em nome de quem se magoou. “Sei exatamente como você se sentiu” pode fechar uma porta importante. Que tal perguntar como foi para a pessoa sair às pressas e o que ela deixou de fazer?</p><p>Uma versão possível seria “Esqueci a reunião e você teve de se reorganizar de última hora. Desculpe. Já pedi o calendário à escola. Hoje à noite podemos dividir as próximas datas?”.</p><h2>E se não vier uma resposta carinhosa?</h2><p>O aplicativo permite pedir mais cinco versões até você gostar de uma delas. Quem recebeu a mensagem pode precisar de tempo, expressar incômodo ou querer ver primeiro o que vai mudar.</p><p>Se o calendário chegar amanhã, faça a sua parte mesmo que a conversa ainda esteja desconfortável. É na terça-feira seguinte que aquela mensagem ganha sentido.</p><section data-geb-component=\"cta\"><h3>Quando pedir desculpas já virou rotina</h3><p>A Análise inicial com Eduarda Bispo permite olhar para as escolhas que antecedem o conflito e identificar o que você pode fazer de outro jeito.</p><a class=\"component-button\" href=\"https://aeduardabispo.com.br/\">Conversar sobre a Análise inicial</a></section>",
+  "referenciasPublicas": [
+    "OPENAI. Como as pessoas estão usando o ChatGPT. 15 set. 2025. Acesso em: 11 dez. 2026. https://openai.com/pt-BR/index/how-people-are-using-chatgpt/",
+    "OPENAI. O ChatGPT diz a verdade? Central de Ajuda, [s.d.]. Acesso em: 11 dez. 2026. https://help.openai.com/pt-br/articles/8313428-does-chatgpt-tell-the-truth"
+  ]
+}

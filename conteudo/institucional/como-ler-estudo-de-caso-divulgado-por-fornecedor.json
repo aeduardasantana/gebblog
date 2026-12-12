@@ -1,0 +1,31 @@
+{
+  "titulo": "O fornecedor diz que a tarefa levou dez segundos. O que entrou nessa conta?",
+  "subtitulo": "Aprenda a ler estudos de caso de tecnologia e a separar um resultado medido em uma etapa de uma promessa sobre o serviço inteiro.",
+  "slug": "como-ler-estudo-de-caso-divulgado-por-fornecedor",
+  "resumo": "Aprenda a ler estudos de caso de tecnologia e a separar um resultado medido em uma etapa de uma promessa sobre o serviço inteiro.",
+  "categoria": "Institucional",
+  "categorias": [
+    "Institucional"
+  ],
+  "tags": [
+    "transparência",
+    "estudos de caso",
+    "evidências"
+  ],
+  "generoEditorial": "Análise",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "09/12/2026",
+  "dataEditorialISO": "2026-12-09",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "O fornecedor diz que a tarefa levou dez segundos. O que entrou nessa conta?",
+  "descricaoSEO": "Aprenda a ler estudos de caso de tecnologia e a separar um resultado medido em uma etapa de uma promessa sobre o serviço inteiro.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/como-ler-estudo-de-caso-divulgado-por-fornecedor/",
+  "conteudoHTML": "<p>Uma manchete informa que uma tarefa caiu de dois minutos para dez segundos. Antes de multiplicar a diferença pelo número de clientes da sua empresa, localize o nome da tarefa no documento de origem.</p><p>No relato do Google Cloud sobre a Nova Gestões, o tempo divulgado se refere à tabulação dos dados após a ligação. Esse recorte é útil para quem precisa organizar o cadastro. Ele não responde quanto tempo o cliente ficou ao telefone nem quantas correções foram necessárias depois.</p><h2>O que observar na fonte</h2><p>Comece pela autoria. Uma empresa que vende a tecnologia pode documentar detalhes valiosos da implantação. Também tem interesse comercial no resultado. Identificar essa relação ajuda a saber quais informações procurar em uma avaliação independente.</p><p>Em seguida, procure o início e o fim da medição. A cartilha de gestão por indicadores do Hospital das Clínicas da UFPE propõe registrar como o indicador é calculado. Aplique o mesmo cuidado ao número que apareceu na reportagem.</p><p>Por último, pergunte qual foi o conjunto de casos observado. Uma rotina de solicitações repetitivas e uma operação com muitas exceções podem exigir volumes diferentes de revisão.</p><h2>Uma frase para levar à reunião</h2><p>Experimente completar “A empresa informou que a etapa ___ passou de ___ para ___ nas condições descritas em ___”. Se faltar uma dessas informações, registre a dúvida.</p><p>Ao compartilhar uma matéria do Blog GEB, leve junto o link do estudo e a pergunta que ainda precisa de resposta. Assim o próximo leitor consegue verificar o dado antes de usá-lo em uma decisão.</p><section data-geb-component=\"cta\"><h3>Discuta quais resultados importam para sua organização</h3><p>Conheça as áreas de Gestão e Tecnologia no portal do GEB e apresente a etapa que sua empresa quer medir antes de investir.</p><a class=\"component-button\" href=\"https://grupoeduardabispo.com.br/\">Conhecer as frentes do grupo</a></section>",
+  "referenciasPublicas": [
+    "GOOGLE CLOUD. Caso de sucesso da Nova Gestões. [s.d.]. Acesso em: 11 dez. 2026. https://cloud.google.com/customers/intl/pt-br/nova-gestoes?hl=pt-BR",
+    "HOSPITAL DAS CLÍNICAS DA UFPE. Iniciando a gestão por indicadores do zero. Recife, dez. 2023. Acesso em: 11 dez. 2026. https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-nordeste/hc-ufpe/governanca/gestao-por-indicadores/cartilhas/iniciando-a-gestao-por-indicadores-do-zero.pdf#page=26"
+  ]
+}

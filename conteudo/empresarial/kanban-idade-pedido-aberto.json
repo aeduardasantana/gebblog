@@ -1,0 +1,30 @@
+{
+  "titulo": "O pedido mais antigo da fila pode estar fora do seu relatório",
+  "subtitulo": "A idade de um trabalho em andamento mostra quais solicitações ainda esperam uma solução, mesmo quando os prazos médios parecem bons.",
+  "slug": "kanban-idade-pedido-aberto",
+  "resumo": "A idade de um trabalho em andamento mostra quais solicitações ainda esperam uma solução, mesmo quando os prazos médios parecem bons.",
+  "categoria": "Empresarial",
+  "categorias": [
+    "Empresarial"
+  ],
+  "tags": [
+    "Kanban",
+    "gestão de filas",
+    "prazos"
+  ],
+  "generoEditorial": "Análise",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "06/12/2026",
+  "dataEditorialISO": "2026-12-06",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "O pedido mais antigo da fila pode estar fora do seu relatório",
+  "descricaoSEO": "A idade de um trabalho em andamento mostra quais solicitações ainda esperam uma solução, mesmo quando os prazos médios parecem bons.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/kanban-idade-pedido-aberto/",
+  "conteudoHTML": "<p>Na sexta-feira, uma equipe comemora dez solicitações entregues em até dois dias. Na segunda, chega a cobrança de um cliente que espera há três semanas. Os dois relatos podem estar corretos. O pedido dele ficou de fora do cálculo porque ainda não terminou.</p><h2>Dois relógios para a mesma operação</h2><p>Conforme a edição brasileira de O Guia Kanban, o tempo de ciclo acompanha o intervalo entre início e término de um item. A idade do item em andamento mede o tempo transcorrido desde o início até agora. A diferença é decisiva quando os trabalhos fáceis saem depressa e os mais trabalhosos ficam abertos.</p><p>Imagine que a empresa considera iniciado o pedido assim que um analista o assume. Se ele passou quatro dias sem responsável antes disso, esse intervalo ficará fora da idade calculada. Guarde também a data de entrada para enxergar a espera do cliente.</p><h2>Uma revisão de dez minutos</h2><p>Ordene as solicitações iniciadas e ainda abertas da mais antiga para a mais recente. Para a primeira, descubra qual foi a última ação concreta. “Aguardando” pouco ajuda. “Falta confirmar a medida da peça com o fornecedor” permite decidir quem vai telefonar e quando o cliente receberá uma posição.</p><p>Verifique se outros itens dependem da mesma resposta. Talvez uma única ligação ajude a liberar vários pedidos. Antes de encerrar, registre o próximo passo e uma data para conferir o avanço.</p><p>Na reunião seguinte, compare o movimento das solicitações antigas com o volume de novas entregas. A equipe passa a enxergar tanto o que concluiu quanto as promessas que continuam em aberto.</p><section data-geb-component=\"cta\"><h3>Encontre os pedidos que ficaram pelo caminho</h3><p>Conheça o trabalho do GEB Empresarial com gestão de processos e leve o exemplo de uma espera que se repete no atendimento.</p><a class=\"component-button\" href=\"https://gebempresarial.grupoeduardabispo.com.br/\">Ver soluções de gestão de processos</a></section>",
+  "referenciasPublicas": [
+    "KANBAN GUIDES. O Guia Kanban. Versão brasileira, dez. 2020. Acesso em: 11 dez. 2026. https://kanbanguides.org/wp-content/uploads/2021/10/Kanban-Guide-PT-BR.pdf#page=9"
+  ]
+}

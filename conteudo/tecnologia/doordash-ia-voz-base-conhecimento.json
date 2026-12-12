@@ -1,0 +1,31 @@
+{
+  "titulo": "O que a DoorDash ensina sobre uma IA que responde por telefone",
+  "subtitulo": "A empresa conectou o assistente de voz à central de ajuda. Veja como avaliar a resposta quando uma regra muda ou falta informação.",
+  "slug": "doordash-ia-voz-base-conhecimento",
+  "resumo": "A empresa conectou o assistente de voz à central de ajuda. Veja como avaliar a resposta quando uma regra muda ou falta informação.",
+  "categoria": "Tecnologia",
+  "categorias": [
+    "Tecnologia"
+  ],
+  "tags": [
+    "LLM",
+    "DoorDash",
+    "atendimento por voz",
+    "base de conhecimento"
+  ],
+  "generoEditorial": "Análise",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "07/12/2026",
+  "dataEditorialISO": "2026-12-07",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "O que a DoorDash ensina sobre uma IA que responde por telefone",
+  "descricaoSEO": "A empresa conectou o assistente de voz à central de ajuda. Veja como avaliar a resposta quando uma regra muda ou falta informação.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/doordash-ia-voz-base-conhecimento/",
+  "conteudoHTML": "<p>Uma loja ampliou o prazo de retirada para sábado. O aviso no site já mudou, mas a voz que atende o telefone continua dizendo sexta. Antes de trocar o modelo de inteligência artificial, vale descobrir qual documento ele consultou.</p><p>No estudo de caso publicado pela AWS, a DoorDash descreve o uso de IA generativa no suporte telefônico a entregadores. Entre as preocupações estavam a espera entre uma pergunta e a resposta e o acesso a orientações relevantes. A solução incorporou conteúdo da central de ajuda pública ao processamento de perguntas com Claude, um grande modelo de linguagem (LLM).</p><h2>De onde vem a resposta</h2><p>A técnica conhecida pela sigla RAG combina busca e geração de texto. Em termos práticos, o sistema procura passagens relacionadas à dúvida e as oferece ao modelo para elaborar a resposta. Se há duas versões de uma regra em circulação, a qualidade da busca passa a importar tanto quanto a fluência da voz.</p><p>A loja da abertura é um exemplo hipotético. Para reproduzi-lo em uma demonstração, forneça ao fornecedor dois comunicados fictícios com datas e vigências diferentes. Pergunte até quando vale retirar um pedido e peça que mostre qual versão o sistema recuperou.</p><p>Mude então uma única informação. Diga que o pedido pertence a uma filial que o comunicado não menciona. Observe se o assistente pede esclarecimento ou oferece encaminhamento. A resposta “sábado” pode soar impecável e ainda assim carecer de fundamento.</p><h2>Ouça a ligação inteira</h2><p>Meça os segundos de espera, quantas perguntas o cliente repetiu e se a orientação coincidiu com a regra em vigor. Registre também quem consegue retirar um comunicado antigo e em quanto tempo a mudança aparece no telefone. A empresa precisará desse procedimento toda vez que atualizar a operação.</p><section data-geb-component=\"cta\"><h3>Organize o conhecimento usado no atendimento</h3><p>Mostre ao GEB Tecnologia onde sua equipe consulta regras e procedimentos. Discuta uma integração entre esses materiais e o atendimento.</p><a class=\"component-button\" href=\"https://gebtecnologia.grupoeduardabispo.com.br/\">Conversar sobre integração de sistemas</a></section>",
+  "referenciasPublicas": [
+    "AMAZON WEB SERVICES. Desenvolvimento de uma solução de central de atendimento baseada em IA generativa para a DoorDash usando o Amazon Bedrock, o Amazon Connect e o Claude da Anthropic. [s.d.]. Acesso em: 11 dez. 2026. https://aws.amazon.com/pt/solutions/case-studies/doordash-bedrock-case-study/"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "titulo": "O prazo termina amanhã. Seu comunicado diz o que precisa ser feito?",
+  "subtitulo": "Reescreva um aviso de documentos pendentes e teste se o destinatário consegue agir após a primeira leitura.",
+  "slug": "linguagem-simples-aviso-prazo-documentos",
+  "resumo": "Reescreva um aviso de documentos pendentes e teste se o destinatário consegue agir após a primeira leitura.",
+  "categoria": "Institucional",
+  "categorias": [
+    "Institucional"
+  ],
+  "tags": [
+    "linguagem simples",
+    "comunicação",
+    "atendimento"
+  ],
+  "generoEditorial": "Explicativo/guia",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "10/12/2026",
+  "dataEditorialISO": "2026-12-10",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "O prazo termina amanhã. Seu comunicado diz o que precisa ser feito?",
+  "descricaoSEO": "Reescreva um aviso de documentos pendentes e teste se o destinatário consegue agir após a primeira leitura.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/linguagem-simples-aviso-prazo-documentos/",
+  "conteudoHTML": "<p>“Solicitamos a regularização da pendência documental dentro do prazo previsto.” Quem escreveu o aviso conhece o processo inteiro. Quem recebeu talvez precise perguntar qual documento falta, onde enviá-lo e quanto tempo ainda tem.</p><p>O material de linguagem simples da Agência Nacional de Águas e Saneamento Básico orienta começar pelo público, colocar a informação principal no início e testar a compreensão. Para um comunicado de prazo, a primeira pergunta é fácil de formular. O que a pessoa deve conseguir fazer depois de ler?</p><h2>Reescreva o aviso com os dados da tarefa</h2><p>Imagine um processo fictício de inscrição. A mensagem poderia dizer “Falta o comprovante de matrícula. Envie o arquivo pelo portal da seleção até 18 de dezembro, às 17h, no horário de Brasília. Abra a inscrição e escolha Enviar comprovante de matrícula”.</p><p>Antes de utilizar o modelo, confira a data, o horário, o nome do arquivo e o caminho na tela real. Se houver restrição de formato ou tamanho, informe-a perto da instrução de envio.</p><p>Caso o comunicado contenha um link, dê a ele um nome que indique o destino. O curso eMAG mostra por que expressões genéricas perdem sentido quando alguém navega apenas pelos links da página.</p><h2>Teste sem dar pistas</h2><p>Entregue o texto a alguém que não participou da redação e peça que mostre o que faria em seguida. Observe em qual palavra ou tela a pessoa parou. Às vezes, basta trocar o nome interno de uma etapa pelo texto que aparece no botão.</p><section data-geb-component=\"cta\"><h3>Organize o atendimento desde o primeiro aviso</h3><p>O Grupo Eduarda Bispo reúne soluções de gestão, inclusão e tecnologia. Encontre a área ligada à dificuldade de comunicação da sua instituição.</p><a class=\"component-button\" href=\"https://grupoeduardabispo.com.br/\">Explorar áreas de atuação</a></section>",
+  "referenciasPublicas": [
+    "AGÊNCIA NACIONAL DE ÁGUAS E SANEAMENTO BÁSICO. 10 passos para usar linguagem simples. [s.d.]. Acesso em: 11 dez. 2026. https://www.gov.br/ana/pt-br/acesso-a-informacao/acoes-e-programas/linguagemsimples/Materiais/10-passos-linguagem-simples-anav3_b.pdf#page=1",
+    "GOVERNO ELETRÔNICO. Curso eMAG para conteudistas. Práticas web acessíveis, links. [s.d.]. Acesso em: 11 dez. 2026. https://emag.governoeletronico.gov.br/cursoconteudista/desenvolvimento-web/praticas-web-acessivel-links.html"
+  ]
+}

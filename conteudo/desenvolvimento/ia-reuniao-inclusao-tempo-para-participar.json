@@ -1,0 +1,32 @@
+{
+  "titulo": "O resumo da reunião ficou pronto antes de todos conseguirem opinar",
+  "subtitulo": "Como usar a IA para preparar uma pauta acessível e distinguir o silêncio de quem ainda está elaborando uma resposta.",
+  "slug": "ia-reuniao-inclusao-tempo-para-participar",
+  "resumo": "Como usar a IA para preparar uma pauta acessível e distinguir o silêncio de quem ainda está elaborando uma resposta.",
+  "categoria": "Desenvolvimento",
+  "categorias": [
+    "Desenvolvimento"
+  ],
+  "tags": [
+    "inclusão",
+    "escuta",
+    "reuniões",
+    "LLM"
+  ],
+  "generoEditorial": "Análise",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "07/12/2026",
+  "dataEditorialISO": "2026-12-07",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "O resumo da reunião ficou pronto antes de todos conseguirem opinar",
+  "descricaoSEO": "Como usar a IA para preparar uma pauta acessível e distinguir o silêncio de quem ainda está elaborando uma resposta.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/ia-reuniao-inclusao-tempo-para-participar/",
+  "conteudoHTML": "<p>A reunião terminou às 15h. Às 15h02, a ata gerada por inteligência artificial já circulava com uma frase categórica. “Todos concordaram com a mudança.” Às 15h08, chegou pelo chat a pergunta que poderia alterar a decisão inteira.</p><p>Imagine que a proposta era trocar o sistema de atendimento. Uma colega queria demonstrar o que aconteceria com os pedidos em andamento. Estava conferindo um exemplo quando a reunião acabou. Que espaço havia para ela contribuir?</p><h2>Use a rapidez antes da conversa</h2><p>Escrever é um dos usos profissionais frequentes do ChatGPT, segundo pesquisa divulgada pela OpenAI. Aproveite essa facilidade para preparar o encontro. Com dados fictícios, peça a um grande modelo de linguagem (LLM) que converta uma pauta em três perguntas curtas. O que vai mudar? Quem pode ser afetado? O que ainda precisamos decidir?</p><p>Envie as perguntas com antecedência em texto acessível. Pergunte aos participantes de que recursos precisam e combine como podem se manifestar, inclusive por escrito. Uma pauta antecipada ajuda a organizar a participação. Intérpretes de Libras, legendas e outros recursos solicitados exigem planejamento próprio.</p><h2>Preste atenção aos verbos da ata</h2><p>No encerramento, leia em voz alta e exiba por escrito o que foi proposto, o que foi decidido e o que ficou para consulta. Peça a cada responsável que confirme o compromisso que lhe foi atribuído. Se houver prazo para contribuições, indique quem as lerá e quando a decisão será comunicada.</p><p>No exemplo, a frase mais fiel seria “A equipe discutiu a mudança e aguarda a verificação dos pedidos em andamento até amanhã”. O ganho de tempo na redação pode ser devolvido a quem ainda precisava falar.</p><section data-geb-component=\"cta\"><h3>Abra espaço para outras formas de participar</h3><p>Conheça as palestras de Eduarda Bispo sobre pessoas e inclusão e leve à sua empresa uma discussão sobre a participação nas decisões.</p><a class=\"component-button\" href=\"https://aeduardabispo.com.br/\">Explorar palestras para empresas</a></section>",
+  "referenciasPublicas": [
+    "OPENAI. Como as pessoas estão usando o ChatGPT. 15 set. 2025. Acesso em: 11 dez. 2026. https://openai.com/pt-BR/index/how-people-are-using-chatgpt/",
+    "OPENAI. O ChatGPT diz a verdade? Central de Ajuda, [s.d.]. Acesso em: 11 dez. 2026. https://help.openai.com/pt-br/articles/8313428-does-chatgpt-tell-the-truth"
+  ]
+}

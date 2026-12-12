@@ -1,0 +1,32 @@
+{
+  "titulo": "A IA fez a lista da casa. Quem ficou responsável por lembrar de tudo?",
+  "subtitulo": "Use um modelo de linguagem para separar tarefas e descubra quem ainda precisa perceber, decidir e cobrar cada etapa da rotina familiar.",
+  "slug": "llm-rotina-familiar-dividir-carga-mental",
+  "resumo": "Use um modelo de linguagem para separar tarefas e descubra quem ainda precisa perceber, decidir e cobrar cada etapa da rotina familiar.",
+  "categoria": "Desenvolvimento",
+  "categorias": [
+    "Desenvolvimento"
+  ],
+  "tags": [
+    "processos",
+    "carga mental",
+    "família",
+    "LLM"
+  ],
+  "generoEditorial": "Explicativo/guia",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "10/12/2026",
+  "dataEditorialISO": "2026-12-10",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "A IA fez a lista da casa. Quem ficou responsável por lembrar de tudo?",
+  "descricaoSEO": "Use um modelo de linguagem para separar tarefas e descubra quem ainda precisa perceber, decidir e cobrar cada etapa da rotina familiar.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/llm-rotina-familiar-dividir-carga-mental/",
+  "conteudoHTML": "<p>A lista de compras ficou pronta em trinta segundos. O cardápio veio organizado por dia. Mesmo assim, às seis da tarde, é você quem descobre que acabou o gás, pergunta se alguém passou no mercado e improvisa o jantar. Quanto trabalho a tecnologia realmente tirou das suas costas?</p><p>Conforme o levantamento sobre o uso do ChatGPT divulgado pela OpenAI em 2025, orientação prática, busca de informações e escrita estão entre as atividades mais frequentes. Uma lista doméstica é uma boa aplicação de um grande modelo de linguagem, também chamado de LLM. A pesquisa descreve usos. Para saber quem se beneficiou na sua casa, é preciso olhar para a rotina depois da lista.</p><h2>Experimente com uma responsabilidade inteira</h2><p>Escolha uma tarefa recorrente, como repor os itens de higiene. Sem enviar nomes ou horários da família, peça ao assistente que separe o trabalho em perceber a falta, verificar o estoque, decidir a compra, buscar os produtos e conferir o que chegou.</p><p>Agora marque em quais etapas alguém da casa depende do seu aviso. Se outra pessoa faz a compra, mas você confere o armário, manda a foto, pergunta se deu certo e guarda tudo, a divisão ficou concentrada na execução.</p><p>Leve o desenho para a conversa. Uma proposta possível é “Você consegue cuidar da reposição até o fim do mês, inclusive perceber quando está acabando? Vamos combinar quanto podemos gastar e o que fazer se faltar um produto”.</p><h2>O detalhe que costuma escapar</h2><p>Dar espaço para alguém assumir inclui aceitar um jeito diferente de fazer. Se toda escolha precisa ser conferida novamente, conversem sobre quais critérios realmente importam. Um item que causa alergia exige atenção. A ordem de arrumar a prateleira pode ser uma preferência.</p><p>Depois de uma semana, contem quantos lembretes cada um precisou dar. Esse número, junto com o relato de quem assumiu a tarefa, diz mais sobre a divisão do que a beleza do cronograma.</p><section data-geb-component=\"cta\"><h3>O peso de organizar a casa inteira</h3><p>A Análise inicial com Eduarda Bispo ajuda a examinar a distribuição das responsabilidades e a preparar uma conversa sobre limites.</p><a class=\"component-button\" href=\"https://aeduardabispo.com.br/\">Analisar minha rotina</a></section>",
+  "referenciasPublicas": [
+    "OPENAI. Como as pessoas estão usando o ChatGPT. 15 set. 2025. Acesso em: 11 dez. 2026. https://openai.com/pt-BR/index/how-people-are-using-chatgpt/",
+    "OPENAI. O ChatGPT diz a verdade? Central de Ajuda, [s.d.]. Acesso em: 11 dez. 2026. https://help.openai.com/pt-br/articles/8313428-does-chatgpt-tell-the-truth"
+  ]
+}

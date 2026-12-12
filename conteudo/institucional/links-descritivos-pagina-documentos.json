@@ -1,0 +1,30 @@
+{
+  "titulo": "Três botões de “baixar”. Qual deles abre o documento certo?",
+  "subtitulo": "Um teste sem o texto que cerca os links ajuda a identificar dificuldades de navegação em páginas com editais e formulários.",
+  "slug": "links-descritivos-pagina-documentos",
+  "resumo": "Um teste sem o texto que cerca os links ajuda a identificar dificuldades de navegação em páginas com editais e formulários.",
+  "categoria": "Institucional",
+  "categorias": [
+    "Institucional"
+  ],
+  "tags": [
+    "acessibilidade digital",
+    "comunicação institucional",
+    "eMAG"
+  ],
+  "generoEditorial": "Explicativo/guia",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "07/12/2026",
+  "dataEditorialISO": "2026-12-07",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "Três botões de “baixar”. Qual deles abre o documento certo?",
+  "descricaoSEO": "Um teste sem o texto que cerca os links ajuda a identificar dificuldades de navegação em páginas com editais e formulários.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/links-descritivos-pagina-documentos/",
+  "conteudoHTML": "<p>Uma página de seleção reúne o edital, o formulário de recurso e o resultado. Cada arquivo tem um botão com a mesma palavra. “Baixar.” Para quem visualiza os blocos completos, o título vizinho pode esclarecer a dúvida. Para quem consulta apenas a lista de links, aparecem três escolhas idênticas.</p><p>O curso de acessibilidade digital eMAG explica que usuários de leitores de tela podem navegar por uma lista de links da página. Essa forma de acesso permite chegar ao documento sem percorrer todo o texto. Depende, porém, de nomes que façam sentido isoladamente.</p><h2>Faça o teste com uma página da instituição</h2><p>Copie só os textos dos links, na ordem em que aparecem. Peça a alguém que encontre o arquivo necessário para contestar o resultado. Se a pessoa precisar abrir todos os documentos para descobrir, você encontrou um ponto de revisão.</p><p>Uma alternativa para o exemplo é escrever “Baixar edital da seleção de estágio”, “Abrir formulário de recurso” e “Consultar resultado preliminar do estágio”. Quando houver mais de uma edição, acrescente o ano ou o período correspondente.</p><h2>Abra também o destino</h2><p>Um nome claro continua sendo enganoso se o botão levar à versão anterior do formulário. Confira o título no arquivo aberto e teste se uma pessoa sem acesso interno consegue consultar o material destinado ao público.</p><p>O ensaio com a lista ajuda a revisar a linguagem. Complete a avaliação navegando com teclado e leitor de tela e ouvindo quem usa esses recursos na rotina.</p><section data-geb-component=\"cta\"><h3>Leve a acessibilidade para a sua comunicação</h3><p>No portal do GEB, encontre as áreas de Inclusão e Tecnologia para conversar sobre barreiras no acesso aos seus materiais digitais.</p><a class=\"component-button\" href=\"https://grupoeduardabispo.com.br/\">Ver as áreas de Inclusão e Tecnologia</a></section>",
+  "referenciasPublicas": [
+    "GOVERNO ELETRÔNICO. Curso eMAG para conteudistas. Práticas web acessíveis, links. [s.d.]. Acesso em: 11 dez. 2026. https://emag.governoeletronico.gov.br/cursoconteudista/desenvolvimento-web/praticas-web-acessivel-links.html"
+  ]
+}

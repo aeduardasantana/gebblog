@@ -1,0 +1,32 @@
+{
+  "titulo": "Você ensaiou o feedback com a IA. E se a equipe discordar?",
+  "subtitulo": "Um roteiro ajuda a preparar a conversa. Veja como dar espaço para a equipe corrigir a versão que o gestor levou pronta para a reunião.",
+  "slug": "feedback-com-ia-escuta-gestor",
+  "resumo": "Um roteiro ajuda a preparar a conversa. Veja como dar espaço para a equipe corrigir a versão que o gestor levou pronta para a reunião.",
+  "categoria": "Desenvolvimento",
+  "categorias": [
+    "Desenvolvimento"
+  ],
+  "tags": [
+    "Meu CEO",
+    "autonomia",
+    "feedback",
+    "LLM"
+  ],
+  "generoEditorial": "Análise",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "11/12/2026",
+  "dataPublicacaoISO": "2026-12-11",
+  "dataEditorial": "09/12/2026",
+  "dataEditorialISO": "2026-12-09",
+  "dataEfetivaRedacaoISO": "2026-12-11",
+  "status": "Publicado",
+  "tituloSEO": "Você ensaiou o feedback com a IA. E se a equipe discordar?",
+  "descricaoSEO": "Um roteiro ajuda a preparar a conversa. Veja como dar espaço para a equipe corrigir a versão que o gestor levou pronta para a reunião.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/feedback-com-ia-escuta-gestor/",
+  "conteudoHTML": "<p>O relatório atrasou pela terceira vez. O gestor pede ao chat uma mensagem firme sobre falta de comprometimento. Recebe uma abertura educada, uma cobrança bem escrita e um convite ao diálogo. O julgamento já entrou na reunião antes do funcionário.</p><p>Na situação imaginada, a planilha que alimenta o relatório chega toda quarta à tarde. A entrega continua marcada para quarta de manhã. Se o gestor começar pelo compromisso da pessoa, pode passar meia hora discutindo atitude e sair sem perceber a incompatibilidade.</p><h2>O que pedir ao modelo antes da reunião</h2><p>Um grande modelo de linguagem (LLM) consegue reformular uma cobrança com facilidade. A própria documentação do ChatGPT alerta para respostas convincentes mesmo diante de perguntas ambíguas. Uma hipótese fornecida pelo gestor pode reaparecer em tom de certeza.</p><p>Faça uma primeira rodada sem nomes, registros de funcionários ou documentos internos. Escreva apenas o fato que consegue demonstrar. Peça três explicações possíveis para o atraso e uma pergunta que permita verificar cada uma. Elimine qualquer diagnóstico sobre a personalidade de quem trabalha com você.</p><p>Na reunião, tente começar por “Nas três últimas semanas, recebi o relatório depois do horário combinado. Pode me mostrar o que acontece desde o momento em que os dados chegam?”.</p><h2>Deixe uma decisão em aberto</h2><p>Quando a resposta vier, pergunte o que a equipe consegue mudar e qual obstáculo depende de você. No exemplo, o gestor poderia negociar o horário com a área que fornece os dados. A pessoa que prepara o relatório poderia sinalizar assim que identificasse risco de atraso.</p><p>Registrem o acordo e uma data para verificar a próxima entrega. Ao final, volte à primeira versão do roteiro e procure uma coisa que mudou depois de ouvir o funcionário. Se nada pudesse mudar, que tipo de participação você estava oferecendo?</p><section data-geb-component=\"cta\"><h3>Prepare uma conversa de gestão</h3><p>Conheça o trabalho de Eduarda Bispo com desenvolvimento de pessoas e palestras para empresas sobre relações e decisões no trabalho.</p><a class=\"component-button\" href=\"https://aeduardabispo.com.br/\">Ver atuação em empresas</a></section>",
+  "referenciasPublicas": [
+    "OPENAI. O ChatGPT diz a verdade? Central de Ajuda, [s.d.]. Acesso em: 11 dez. 2026. https://help.openai.com/pt-br/articles/8313428-does-chatgpt-tell-the-truth",
+    "OPENAI. Como as pessoas estão usando o ChatGPT. 15 set. 2025. Acesso em: 11 dez. 2026. https://openai.com/pt-BR/index/how-people-are-using-chatgpt/"
+  ]
+}
