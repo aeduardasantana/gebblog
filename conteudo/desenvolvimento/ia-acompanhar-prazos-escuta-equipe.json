@@ -1,0 +1,32 @@
+{
+  "titulo": "A IA acompanha prazos. Quem acompanha as pessoas?",
+  "subtitulo": "Separe o acompanhamento de tarefas da escuta necessária para compreender as condições de trabalho.",
+  "slug": "ia-acompanhar-prazos-escuta-equipe",
+  "resumo": "Separe o acompanhamento de tarefas da escuta necessária para compreender as condições de trabalho.",
+  "categoria": "Desenvolvimento",
+  "categorias": [
+    "Desenvolvimento"
+  ],
+  "tags": [
+    "LLM",
+    "liderança",
+    "escuta"
+  ],
+  "generoEditorial": "Análise",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "15/12/2026",
+  "dataPublicacaoISO": "2026-12-15",
+  "dataEditorial": "14/12/2026",
+  "dataEditorialISO": "2026-12-14",
+  "dataEfetivaRedacaoISO": "2026-12-15",
+  "status": "Publicado",
+  "tituloSEO": "A IA acompanha prazos. Quem acompanha as pessoas?",
+  "descricaoSEO": "Separe o acompanhamento de tarefas da escuta necessária para compreender as condições de trabalho.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/ia-acompanhar-prazos-escuta-equipe/",
+  "documentId": "1aa6NUVaclBU7pBQkKgjH1oH2s1LubmQRFDtD64yUkXQ",
+  "conteudoHTML": "<p>Uma gestora pede a um modelo de linguagem que transforme anotações de uma semana em uma lista de pendências. A lista informa o que está atrasado e sugere cobranças. Ela pode ajudar a preparar a reunião, mas não revela por si só o que está impedindo cada pessoa de trabalhar.</p><h2>A diferença entre indicador e contexto</h2><p>Use a ferramenta para organizar os fatos disponíveis: prazo acordado, etapa atual, dependências e dúvidas a esclarecer. Não peça que atribua ao funcionário características psicológicas ou intenções a partir de um atraso. Não inclua dados privados ou avaliações pessoais em sistemas não autorizados. Um atraso pode decorrer de prioridades conflitantes, falhas de processo ou dificuldades que a pessoa ainda não comunicou.</p><p>A investigação de Phang e colaboradores sobre uso afetivo do ChatGPT, publicada em 2025, combinou diferentes métodos e um experimento de 28 dias. Identificou variações de bem-estar e dependência associadas aos padrões de uso. O estudo não avalia diretamente reuniões de trabalho, nem demonstra efeito causal geral sobre relações profissionais. Seu recorte convida a refletir sobre o lugar atribuído à ferramenta na relação com outras pessoas.</p><h2>Reserve tempo para ouvir</h2><p>Antes de decidir uma ação, pergunte à equipe o que precisa mudar para que a entrega seja possível. Registre o que depende do gestor e o que depende de outras áreas. Combine um próximo passo verificável, em vez de transformar toda conversa em cobrança. A IA pode organizar a pauta, mas compreender a pessoa exige disponibilidade e reciprocidade.</p><section data-geb-component=\"cta\"><h3>Clareza para compreender</h3><p>Conheça a Análise inicial de Eduarda Bispo para organizar questões e possibilidades de mudança.</p><a class=\"component-button\" href=\"https://aeduardabispo.com.br/\">Conhecer a Análise inicial</a></section>",
+  "referenciasPublicas": [
+    "PHANG, Jason et al. Investigating affective use and emotional well-being on ChatGPT. MIT Media Lab, 21 mar. 2025. Pesquisa em inglês. https://www.media.mit.edu/publications/investigating-affective-use-and-emotional-well-being-on-chatgpt/ Acesso em: 15 dez. 2026.",
+    "WILLIAMS, Rhiannon. A OpenAI divulga primeira pesquisa sobre como o uso do ChatGPT afeta o bem-estar emocional das pessoas. MIT Technology Review Portugal, abr. 2025. https://www.mittechreview.pt/2025/inteligencia-artificial/slug-chatgpt-bem-estar-emocional-estudos-openai-mit/ Acesso em: 15 dez. 2026."
+  ]
+}

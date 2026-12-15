@@ -1,0 +1,31 @@
+{
+  "titulo": "Transforme uma instrução de trabalho em checklist com IA sem perder as exceções",
+  "subtitulo": "Uma simulação para criar checklists rastreáveis a partir de instruções de trabalho.",
+  "slug": "llm-checklist-instrucao-trabalho-excecoes",
+  "resumo": "Uma simulação para criar checklists rastreáveis a partir de instruções de trabalho.",
+  "categoria": "Tecnologia",
+  "categorias": [
+    "Tecnologia"
+  ],
+  "tags": [
+    "LLM",
+    "procedimentos",
+    "checklist"
+  ],
+  "generoEditorial": "Tutorial",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "15/12/2026",
+  "dataPublicacaoISO": "2026-12-15",
+  "dataEditorial": "14/12/2026",
+  "dataEditorialISO": "2026-12-14",
+  "dataEfetivaRedacaoISO": "2026-12-15",
+  "status": "Publicado",
+  "tituloSEO": "Transforme uma instrução de trabalho em checklist com IA sem perder as exceções",
+  "descricaoSEO": "Uma simulação para criar checklists rastreáveis a partir de instruções de trabalho.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/llm-checklist-instrucao-trabalho-excecoes/",
+  "documentId": "13zxCggQJPJt1VP0Fyn0wTLDxixYovcWQ0JwKfZydM_8",
+  "conteudoHTML": "<p>Uma instrução de trabalho extensa pode tornar-se difícil de consultar durante a execução de uma tarefa. A IA pode converter o texto em uma sequência de verificações, desde que preserve condições e exceções e não invente etapas.</p><h2>Experimente com uma rotina fictícia</h2><p>Considere a instrução: conferir o código do pedido; verificar quantidade; se houver divergência, interromper a expedição e registrar ocorrência; somente liberar após correção. Peça ao modelo que produza um checklist, indicando a etapa de origem de cada item e separando as condições de bloqueio. A saída esperada inclui a verificação do código e quantidade, uma pergunta sobre divergência e a condição de liberação após correção. Não deve permitir expedir antes dessa correção.</p><p>Compare a saída com a instrução original. Se a IA transformar uma condição obrigatória em sugestão, corrija o checklist. Se criar etapas não previstas, solicite justificativa e retire aquelas sem respaldo.</p><h2>Meça o resultado completo</h2><p>O guia de prompts do Governo Digital orienta o uso de instruções claras e a avaliação das respostas. Ao experimentar em ambiente autorizado, contabilize tempo de preparação, revisão e teste, além de omissões e acréscimos indevidos. Não envie informações operacionais sigilosas ou dados pessoais sem regras adequadas de proteção. Valide o checklist com quem executa e aprova o procedimento. O exemplo é fictício e não representa ganho real de produtividade: ele demonstra um método para verificar se a IA pode ajudar em determinada tarefa.</p><section data-geb-component=\"cta\"><h3>Organize rotinas com tecnologia</h3><p>Conheça o GEB Tecnologia.</p><a class=\"component-button\" href=\"https://gebtecnologia.grupoeduardabispo.com.br/\">Acessar GEB Tecnologia</a></section>",
+  "referenciasPublicas": [
+    "BRASIL. Governo Digital. Guia prático de prompt e pesquisa com IA para servidores públicos. https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-pratico-de-prompt-e-pesquisa-com-ia-para-servidores-publicos/ Acesso em: 15 dez. 2026."
+  ]
+}
