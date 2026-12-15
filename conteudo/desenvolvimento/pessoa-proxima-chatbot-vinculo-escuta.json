@@ -1,0 +1,32 @@
+{
+  "titulo": "Quando alguém próximo prefere conversar com um chatbot: como manter o vínculo",
+  "subtitulo": "Converse sobre o uso afetivo de IA sem ridicularizar a experiência de quem procura acolhimento.",
+  "slug": "pessoa-proxima-chatbot-vinculo-escuta",
+  "resumo": "Converse sobre o uso afetivo de IA sem ridicularizar a experiência de quem procura acolhimento.",
+  "categoria": "Desenvolvimento",
+  "categorias": [
+    "Desenvolvimento"
+  ],
+  "tags": [
+    "LLM",
+    "vínculos",
+    "escuta"
+  ],
+  "generoEditorial": "Análise",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "15/12/2026",
+  "dataPublicacaoISO": "2026-12-15",
+  "dataEditorial": "13/12/2026",
+  "dataEditorialISO": "2026-12-13",
+  "dataEfetivaRedacaoISO": "2026-12-15",
+  "status": "Publicado",
+  "tituloSEO": "Quando alguém próximo prefere conversar com um chatbot: como manter o vínculo",
+  "descricaoSEO": "Converse sobre o uso afetivo de IA sem ridicularizar a experiência de quem procura acolhimento.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/pessoa-proxima-chatbot-vinculo-escuta/",
+  "documentId": "13R4RZCW0TV7Sd890TEq3xsvXxtprP-cFSaUTcEWgezc",
+  "conteudoHTML": "<p>Imagine que uma pessoa próxima mencione que recorre a um chatbot quando está preocupada. Você pode sentir que deixou de ser procurado ou que uma máquina está ocupando um espaço antes compartilhado. A resposta imediata de reprovação, porém, pode dificultar a conversa que você deseja preservar.</p><h2>Interesse antes de julgamento</h2><p>Pergunte o que a pessoa encontra nessas interações: organização das ideias, disponibilidade, informações ou sensação de acolhimento. Não solicite acesso às conversas privadas. Phang e colaboradores (2025) investigaram usos afetivos do ChatGPT com questionários, análise de conversas e um experimento de 28 dias. Indicadores de dependência e bem-estar variaram entre padrões de utilização. Os resultados não autorizam concluir que uma pessoa específica esteja dependente, nem que todo uso afetivo seja prejudicial.</p><h2>Proponha um encontro possível</h2><p>Em vez de disputar a atenção com a ferramenta, proponha um momento concreto para conversar: uma caminhada, um café ou uma ligação em horário combinado. Escute sem transformar a conversa em interrogatório. Se houver preocupação com sofrimento persistente ou prejuízo na rotina, incentive apoio profissional apropriado, sem diagnosticar.</p><p>Modelos de linguagem podem responder a relatos, mas não assumem a responsabilidade afetiva de uma relação humana. A reciprocidade envolve tempos diferentes, disponibilidade negociada e respeito à privacidade. O desafio não é eliminar toda tecnologia: é preservar a possibilidade de estar presente para o outro.</p><section data-geb-component=\"cta\"><h3>Análise inicial: compreenda os vínculos</h3><p>Identifique questões que dificultam o diálogo e possibilidades de mudança.</p><a class=\"component-button\" href=\"https://aeduardabispo.com.br/\">Conhecer a Análise inicial</a></section>",
+  "referenciasPublicas": [
+    "PHANG, Jason et al. Investigating affective use and emotional well-being on ChatGPT. MIT Media Lab, 21 mar. 2025. Pesquisa em inglês. https://www.media.mit.edu/publications/investigating-affective-use-and-emotional-well-being-on-chatgpt/ Acesso em: 15 dez. 2026.",
+    "WILLIAMS, Rhiannon. A OpenAI divulga primeira pesquisa sobre como o uso do ChatGPT afeta o bem-estar emocional das pessoas. MIT Technology Review Portugal, abr. 2025. https://www.mittechreview.pt/2025/inteligencia-artificial/slug-chatgpt-bem-estar-emocional-estudos-openai-mit/ Acesso em: 15 dez. 2026."
+  ]
+}

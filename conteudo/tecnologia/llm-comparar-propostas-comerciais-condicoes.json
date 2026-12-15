@@ -1,0 +1,31 @@
+{
+  "titulo": "Use IA para comparar propostas comerciais sem inventar condições",
+  "subtitulo": "Uma simulação de comparação de propostas com rastreabilidade de preços, prazos e lacunas.",
+  "slug": "llm-comparar-propostas-comerciais-condicoes",
+  "resumo": "Uma simulação de comparação de propostas com rastreabilidade de preços, prazos e lacunas.",
+  "categoria": "Tecnologia",
+  "categorias": [
+    "Tecnologia"
+  ],
+  "tags": [
+    "LLM",
+    "compras",
+    "fornecedores"
+  ],
+  "generoEditorial": "Tutorial",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "15/12/2026",
+  "dataPublicacaoISO": "2026-12-15",
+  "dataEditorial": "12/12/2026",
+  "dataEditorialISO": "2026-12-12",
+  "dataEfetivaRedacaoISO": "2026-12-15",
+  "status": "Publicado",
+  "tituloSEO": "Use IA para comparar propostas comerciais sem inventar condições",
+  "descricaoSEO": "Uma simulação de comparação de propostas com rastreabilidade de preços, prazos e lacunas.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/llm-comparar-propostas-comerciais-condicoes/",
+  "documentId": "1Gm_h3sl75z9NtKnvmO1i00ecw4A-kwPsUoGuPoOLyt0",
+  "conteudoHTML": "<p>Um comprador recebe propostas com formatos diferentes. Em vez de pedir ao chatbot qual é a melhor, pode solicitar uma tabela que destaque condições verificáveis. A ferramenta auxilia na leitura, mas a decisão de compra exige conferência humana.</p><h2>Simulação com dados fictícios</h2><p>Proposta A: R$ 900 por mês, suporte em horário comercial e implantação de R$ 500. Proposta B: R$ 1.050 por mês, implantação incluída e suporte sem horário informado. Peça ao modelo: extraia valor mensal, custo de implantação e horário de suporte; calcule o custo em 12 meses apenas com os valores expressos; escreva não informado quando faltar uma condição. A saída esperada é R$ 11.300 para A e R$ 12.600 para B, sem atribuir suporte 24 horas à segunda proposta.</p><h2>Valide antes de decidir</h2><p>Confira cada cálculo e cada condição na fonte original. Pergunte aos fornecedores sobre impostos, reajustes, cancelamento e limites de suporte, se não estiverem expressos. Não envie contratos reais ou dados pessoais a ferramentas sem autorização e regras de segurança. O guia de prompts do Governo Digital reforça a necessidade de formular instruções e avaliar respostas de IA.</p><p>Para avaliar o método, compare o tempo gasto na extração manual com o tempo total usando IA, incluindo anonimização, revisão e correções. Registre quantas condições omitidas ou inventadas apareceram. A simulação ilustra um procedimento, não demonstra economia obtida em uma empresa real.</p><section data-geb-component=\"cta\"><h3>Organize a análise de propostas</h3><p>Conheça soluções tecnológicas voltadas à organização de rotinas empresariais.</p><a class=\"component-button\" href=\"https://gebtecnologia.grupoeduardabispo.com.br/\">Conhecer GEB Tecnologia</a></section>",
+  "referenciasPublicas": [
+    "BRASIL. Governo Digital. Guia prático de prompt e pesquisa com IA para servidores públicos. https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-pratico-de-prompt-e-pesquisa-com-ia-para-servidores-publicos/ Acesso em: 15 dez. 2026."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "titulo": "Duas versões da mesma política: ensine a IA a sinalizar conflitos",
+  "subtitulo": "Compare documentos internos com IA sem transformar divergências em instruções falsas.",
+  "slug": "llm-faq-versoes-conflitos-documentos",
+  "resumo": "Compare documentos internos com IA sem transformar divergências em instruções falsas.",
+  "categoria": "Tecnologia",
+  "categorias": [
+    "Tecnologia"
+  ],
+  "tags": [
+    "LLM",
+    "documentação",
+    "atendimento"
+  ],
+  "generoEditorial": "Tutorial",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "15/12/2026",
+  "dataPublicacaoISO": "2026-12-15",
+  "dataEditorial": "13/12/2026",
+  "dataEditorialISO": "2026-12-13",
+  "dataEfetivaRedacaoISO": "2026-12-15",
+  "status": "Publicado",
+  "tituloSEO": "Duas versões da mesma política: ensine a IA a sinalizar conflitos",
+  "descricaoSEO": "Compare documentos internos com IA sem transformar divergências em instruções falsas.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/llm-faq-versoes-conflitos-documentos/",
+  "documentId": "1kd5-RqiMSIAn9K6AfgeG2OrCnaLgUpuLvXsg8LQGlNA",
+  "conteudoHTML": "<p>Uma equipe pode manter respostas frequentes em documentos diferentes. Quando um texto é atualizado e outro permanece antigo, a IA pode apresentar uma resposta convincente baseada na versão errada. O desafio é organizar a fonte, não apenas formular uma pergunta melhor.</p><h2>Simule um conflito documental</h2><p>Use duas políticas fictícias: documento A, de 1º de novembro, informa prazo de resposta de dois dias úteis; documento B, de 20 de novembro, informa quatro dias úteis. Peça ao modelo que identifique os trechos conflitantes, suas datas e a informação necessária para saber qual está vigente. A saída esperada deve sinalizar conflito e não escolher automaticamente a versão mais recente, pois a data sozinha não comprova aprovação.</p><p>Depois, forneça uma regra fictícia indicando que apenas o documento B foi formalmente aprovado. Solicite uma resposta de atendimento com referência à versão utilizada. Confira se o prazo foi preservado e se o modelo não acrescentou condições inexistentes.</p><h2>Institua uma fonte autorizada</h2><p>Antes de usar documentos reais, defina proprietário, versão, vigência e acesso permitido. Remova informações pessoais desnecessárias. O guia de prompts do Governo Digital oferece orientações para estruturar perguntas e conferir resultados. Compare o tempo de revisão manual e assistida, contabilizando erros e retrabalho. O exemplo não é um resultado observado em uma empresa: é um teste reproduzível para decidir se vale automatizar parte da rotina.</p><section data-geb-component=\"cta\"><h3>Melhore a organização da informação</h3><p>Conheça a atuação do GEB Tecnologia em soluções digitais.</p><a class=\"component-button\" href=\"https://gebtecnologia.grupoeduardabispo.com.br/\">Acessar GEB Tecnologia</a></section>",
+  "referenciasPublicas": [
+    "BRASIL. Governo Digital. Guia prático de prompt e pesquisa com IA para servidores públicos. https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-pratico-de-prompt-e-pesquisa-com-ia-para-servidores-publicos/ Acesso em: 15 dez. 2026."
+  ]
+}

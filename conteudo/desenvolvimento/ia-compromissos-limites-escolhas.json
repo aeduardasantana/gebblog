@@ -1,0 +1,32 @@
+{
+  "titulo": "A IA organizou seus compromissos. Mas você realmente quer assumir todos?",
+  "subtitulo": "Use a IA para visualizar compromissos sem delegar a ela a decisão sobre o que você pode oferecer.",
+  "slug": "ia-compromissos-limites-escolhas",
+  "resumo": "Use a IA para visualizar compromissos sem delegar a ela a decisão sobre o que você pode oferecer.",
+  "categoria": "Desenvolvimento",
+  "categorias": [
+    "Desenvolvimento"
+  ],
+  "tags": [
+    "LLM",
+    "limites",
+    "autonomia"
+  ],
+  "generoEditorial": "Análise",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "15/12/2026",
+  "dataPublicacaoISO": "2026-12-15",
+  "dataEditorial": "12/12/2026",
+  "dataEditorialISO": "2026-12-12",
+  "dataEfetivaRedacaoISO": "2026-12-15",
+  "status": "Publicado",
+  "tituloSEO": "A IA organizou seus compromissos. Mas você realmente quer assumir todos?",
+  "descricaoSEO": "Use a IA para visualizar compromissos sem delegar a ela a decisão sobre o que você pode oferecer.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/ia-compromissos-limites-escolhas/",
+  "documentId": "1mpJ7T-FGFv_GygDz0RGvAm6U3S61Rj9SpAgdvuj_67E",
+  "conteudoHTML": "<p>Imagine receber três convites para o mesmo fim de semana: uma visita, uma tarefa de trabalho e um compromisso familiar. Você pede a um modelo de linguagem que distribua tudo na agenda. Ele encontra horários, sugere deslocamentos e entrega um plano aparentemente eficiente. O que o calendário não sabe é quanto esforço emocional cada compromisso exige de você.</p><h2>Diferencie disponibilidade de capacidade</h2><p>Uma hora livre não é necessariamente uma hora que você deseja ocupar. Antes de pedir uma solução, registre o que considera necessário, o que gostaria de fazer e o que aceitou por medo de decepcionar. Peça ao modelo opções que incluam adiar ou recusar, e não apenas encaixar. Use dados fictícios ou genéricos, evitando nomes e detalhes privados.</p><p>A investigação de Phang e colaboradores, publicada em março de 2025, combinou análise de milhões de conversas, questionários e um experimento de quatro semanas com quase mil participantes. O uso afetivo e os indicadores de dependência variaram de acordo com características e padrões de utilização. A pesquisa não prova que usar IA para planejar compromissos prejudique a autonomia. Ela justifica, porém, atenção ao modo como incorporamos a ferramenta às decisões.</p><h2>O compromisso que você escolhe</h2><p>Antes de enviar a resposta sugerida pela IA, pergunte: eu sustentaria essa decisão se alguém ficasse frustrado? Se precisar recusar, explique o limite com respeito e, se desejar, proponha outra possibilidade. Não é necessário inventar justificativas. A agenda deve servir às escolhas humanas, não transformar toda disponibilidade em obrigação.</p><section data-geb-component=\"cta\"><h3>Análise inicial: compreenda seus limites</h3><p>Organize as situações que exigem uma decisão e identifique alternativas possíveis.</p><a class=\"component-button\" href=\"https://aeduardabispo.com.br/\">Conhecer a Análise inicial</a></section>",
+  "referenciasPublicas": [
+    "PHANG, Jason et al. Investigating affective use and emotional well-being on ChatGPT. MIT Media Lab, 21 mar. 2025. Pesquisa em inglês. https://www.media.mit.edu/publications/investigating-affective-use-and-emotional-well-being-on-chatgpt/ Acesso em: 15 dez. 2026.",
+    "WILLIAMS, Rhiannon. A OpenAI divulga primeira pesquisa sobre como o uso do ChatGPT afeta o bem-estar emocional das pessoas. MIT Technology Review Portugal, abr. 2025. https://www.mittechreview.pt/2025/inteligencia-artificial/slug-chatgpt-bem-estar-emocional-estudos-openai-mit/ Acesso em: 15 dez. 2026."
+  ]
+}
