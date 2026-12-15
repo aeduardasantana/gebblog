@@ -1,0 +1,33 @@
+{
+  "titulo": "A IA concordou com você. Isso resolve a conversa?",
+  "subtitulo": "Como usar um chatbot para preparar uma conversa sem transformar sua resposta em veredito sobre outra pessoa.",
+  "slug": "ia-concordancia-conversa-dificil-perspectivas",
+  "resumo": "Como usar um chatbot para preparar uma conversa sem transformar sua resposta em veredito sobre outra pessoa.",
+  "categoria": "Desenvolvimento",
+  "categorias": [
+    "Desenvolvimento"
+  ],
+  "tags": [
+    "LLM",
+    "escuta",
+    "autonomia",
+    "relações"
+  ],
+  "generoEditorial": "Análise",
+  "autorPublico": "Redação GEB — produção assistida por IA",
+  "dataPublicacao": "15/12/2026",
+  "dataPublicacaoISO": "2026-12-15",
+  "dataEditorial": "15/12/2026",
+  "dataEditorialISO": "2026-12-15",
+  "dataEfetivaRedacaoISO": "2026-12-15",
+  "status": "Publicado",
+  "tituloSEO": "A IA concordou com você. Isso resolve a conversa?",
+  "descricaoSEO": "Como usar um chatbot para preparar uma conversa sem transformar sua resposta em veredito sobre outra pessoa.",
+  "canonicalUrl": "https://blog.grupoeduardabispo.com.br/artigo/ia-concordancia-conversa-dificil-perspectivas/",
+  "documentId": "1CTVGQaRMyKytVk0pdp7Gg3i4WeYUmTJYPkUIV1BbGX4",
+  "conteudoHTML": "<p>Imagine que você recebeu uma mensagem curta de uma colega: ela não poderá assumir uma tarefa que vocês costumam dividir. Você se sente desconsiderado. Ao contar a história a um chatbot, recebe uma explicação que parece confirmar sua impressão. O texto é organizado, acolhedor e convincente. Mas a colega ainda não foi ouvida.</p><p>Um grande modelo de linguagem (LLM) pode ajudar a separar fatos, emoções e possíveis interpretações. O problema começa quando uma resposta plausível vira prova sobre a intenção de alguém. O sistema trabalha com a descrição que você forneceu, não com acesso privilegiado ao que a outra pessoa pensa.</p><h2>Quando o acolhimento não é a mesma coisa que concordância</h2><p>Em 2025, Jason Phang e colaboradores, do MIT Media Lab e da OpenAI, divulgaram uma investigação com análise automatizada de mais de quatro milhões de conversas, questionários com mais de quatro mil usuários e um experimento de 28 dias com quase mil participantes. Uso muito intenso apareceu associado a indicadores autorrelatados de dependência. As relações com bem-estar variaram conforme características e duração do uso. Isso não estabelece que o chatbot cause afastamento em todas as pessoas, nem demonstra que discordar de alguém seja consequência de usar IA.</p><p>A pesquisa ajuda a formular uma pergunta, não um diagnóstico: quando você procura uma segunda perspectiva, ainda está disposto a ouvir algo que contrarie sua primeira interpretação?</p><h2>Faça a ferramenta trabalhar a favor do diálogo</h2><p>Em vez de perguntar se a colega foi injusta, descreva a situação sem nomes e peça ao modelo três interpretações possíveis, os fatos que não conhece e duas perguntas que você poderia fazer diretamente. Não cole conversas privadas nem dados que permitam identificar terceiros. Leia a resposta como hipótese, não como avaliação clínica ou sentença.</p><p>Depois, diga à pessoa o que observou e como isso afetou você. Pergunte se ela consegue conversar. Caso não possa naquele momento, proponha uma hora para retomar o assunto. Durante a conversa, deixe que a outra versão altere a sua, se houver motivos para isso.</p><p>Clareza para compreender. Consciência para mudar. Uma ferramenta pode ajudar a organizar o pensamento, mas a decisão de escutar, negociar e construir um vínculo continua humana.</p><section data-geb-component=\"cta\"><h3>Retome uma conversa com mais clareza</h3><p>A Análise inicial de Eduarda Bispo ajuda a compreender uma situação, organizar questões e identificar caminhos possíveis para lidar com ela.</p><a class=\"component-button\" href=\"https://aeduardabispo.com.br/\">Conhecer a Análise inicial</a></section>",
+  "referenciasPublicas": [
+    "PHANG, Jason et al. Investigating affective use and emotional well-being on ChatGPT. MIT Media Lab, 21 mar. 2025. Síntese da pesquisa em inglês. Disponível em: https://www.media.mit.edu/publications/investigating-affective-use-and-emotional-well-being-on-chatgpt/. Acesso em: 15 dez. 2026.",
+    "WILLIAMS, Rhiannon. A OpenAI divulga primeira pesquisa sobre como o uso do ChatGPT afeta o bem-estar emocional das pessoas. MIT Technology Review Portugal, abr. 2025. Leitura jornalística em português. Disponível em: https://www.mittechreview.pt/2025/inteligencia-artificial/slug-chatgpt-bem-estar-emocional-estudos-openai-mit/. Acesso em: 15 dez. 2026."
+  ]
+}
